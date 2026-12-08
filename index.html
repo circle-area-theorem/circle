@@ -1,0 +1,2708 @@
+<!DOCTYPE html>
+<html lang="th"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwNDk3ODM5NzY4NjcyODE2ODA5MyIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzRmZDhlMzNiNDQwMDZiYjlfY2lyY2xlX2NhbGN1bGF0b3JfbTMuaHRtbC0zNDUifSwiZXhwIjoxNzk2NzM0OTgwLCJpYXQiOjE3OTY3MzEzODAsImFsZyI6IlJTMjU2In0.XwnWnyQOnVkX6ls9GYJcCikdV4-G4d93PW39gmqkv48gKn9cO2k0ZTjtrvN9k25VUgg-NPxlRFWpcJrABLbX9wwhkTPfW_8CoTjQ0REOxroMWLuP6rOpXjiBrmNeSf0O6sm3BHZLCjJk-0BotpvHe3ji40HxaTly0MB1B5Rg5q0Z4dM5dpiNU377nOsKz7If1kxZbVnYp8BM1EObqHtg6cuicgxwJzIqlUw-lFl6eZME339DMFyPSc4B0SE__l1OokzBhsxN2VERVSP4ba7sbcJ06VutGKRQxASORR6-DWOngRByQZKi220teK6oZx7nyhROW5-LEfd--VNl7W_PDg","c_4fd8e33b44006bb9_circle_calculator_m3.html-345")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="theme-color" content="#4f46e5">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>โปรแกรมคำนวณวงกลมและทฤษฎีบทวงกลม ม.3</title>
+    <!-- โหลด Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- โหลดฟอนต์ Prompt และ Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brand-primary: #4f46e5;
+            --brand-primary-dark: #4338ca;
+            --brand-soft: #eef2ff;
+            --brand-border: #c7d2fe;
+        }
+        body {
+            font-family: 'Prompt', 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+            padding-bottom: 76px;
+        }
+        @media (min-width: 576px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+        .rounded-4xl {
+            border-radius: 1.5rem !important;
+        }
+        .bg-brand-gradient {
+            background: linear-gradient(135deg, #4f46e5 0%, #3730a3 100%);
+        }
+        .btn-brand {
+            background-color: var(--brand-primary);
+            border-color: var(--brand-primary);
+            color: #fff;
+        }
+        .btn-brand:hover, .btn-brand:focus {
+            background-color: var(--brand-primary-dark);
+            border-color: var(--brand-primary-dark);
+            color: #fff;
+        }
+        .text-brand {
+            color: var(--brand-primary) !important;
+        }
+        .bg-brand-soft {
+            background-color: var(--brand-soft) !important;
+        }
+        .border-brand-soft {
+            border-color: var(--brand-border) !important;
+        }
+        .nav-pills .nav-link {
+            color: #475569;
+            font-weight: 600;
+            border-radius: 0.85rem;
+            padding: 0.6rem 1rem;
+            transition: all 0.2s ease;
+        }
+        .nav-pills .nav-link:hover {
+            background-color: #f1f5f9;
+        }
+        .nav-pills .nav-link.active {
+            background-color: var(--brand-primary);
+            color: #fff;
+            box-shadow: 0 4px 10px rgba(79, 70, 229, 0.25);
+        }
+        .mobile-bottom-nav .nav-link {
+            font-size: 0.7rem;
+            padding: 0.4rem 0.25rem;
+            border-radius: 0.75rem;
+            color: #475569;
+            font-weight: 500;
+        }
+        .mobile-bottom-nav .nav-link.active {
+            background-color: var(--brand-primary);
+            color: #fff;
+            font-weight: 700;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        /* ป้องกันการซูมอัตโนมัติบนมือถือเวลาแตะช่องกรอกข้อมูล */
+        .form-control, .form-select {
+            font-size: 16px;
+            border-radius: 0.85rem;
+        }
+        @media (min-width: 576px) {
+            .form-control, .form-select {
+                font-size: 0.9rem;
+            }
+        }
+        .card-hover {
+            transition: transform 0.18s ease, box-shadow 0.18s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08) !important;
+        }
+    </style>
+</head>
+<body class="d-flex flex-column min-vh-100" style="">
+
+    <!-- =========================================================
+         Modal 1: หน้าต่างถามค่าพาย (π) ทันทีเมื่อเปิดเว็บ
+         ========================================================= -->
+    <div class="modal fade" id="piWelcomeModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="piWelcomeModalLabel" style="" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4xl border-0 shadow-lg p-2 p-sm-3">
+                <div class="modal-body">
+                    <div class="mx-auto mb-3 d-flex align-items-center justify-content-center rounded-4 bg-brand-soft text-brand fw-bold fs-3" style="width: 56px; height: 56px;">
+                        π
+                    </div>
+                    <h4 class="fw-bold text-center text-dark mb-1" id="piWelcomeModalLabel">กำหนดค่าพาย (π) ที่ต้องการใช้</h4>
+                    <p class="text-secondary text-center small mb-4">
+                        เลือกค่าพายสำหรับคำนวณพื้นที่ เส้นรอบวง ส่วนโค้ง และเซกเตอร์ (สามารถเปลี่ยนใหม่ได้ตลอดเวลาจากแถบด้านบน)
+                    </p>
+
+                    <div class="d-grid gap-2.5">
+                        <button type="button" onclick="selectPiAndClose('math')" class="btn text-start p-3 rounded-4 border-2 border-primary bg-brand-soft d-flex align-items-center justify-content-between mb-2">
+                            <div>
+                                <div class="fw-bold text-dark">1. ค่ามาตรฐานจากระบบ (แนะนำ)</div>
+                                <div class="small text-brand font-monospace">3.1415926536...</div>
+                            </div>
+                            <span class="badge bg-brand-gradient rounded-pill px-3 py-2">เลือก →</span>
+                        </button>
+
+                        <button type="button" onclick="selectPiAndClose('3.14')" class="btn btn-outline-secondary text-start p-3 rounded-4 d-flex align-items-center justify-content-between mb-2">
+                            <div>
+                                <div class="fw-semibold text-dark">2. ค่าประมาณ 3.14</div>
+                                <div class="small text-muted">นิยมใช้ในโจทย์ทั่วไป</div>
+                            </div>
+                            <span class="fw-bold text-secondary">3.14</span>
+                        </button>
+
+                        <button type="button" onclick="selectPiAndClose('22/7')" class="btn btn-outline-secondary text-start p-3 rounded-4 d-flex align-items-center justify-content-between mb-2">
+                            <div>
+                                <div class="fw-semibold text-dark">3. เศษส่วน 22/7</div>
+                                <div class="small text-muted">≈ 3.142857 (เหมาะกับรัศมีหาร 7 ลงตัว)</div>
+                            </div>
+                            <span class="fw-bold text-secondary">22/7</span>
+                        </button>
+
+                        <div class="p-3 rounded-4 bg-light border">
+                            <label for="modalCustomPiInput" class="form-label fw-semibold text-dark small mb-2">4. กำหนดค่าพายเอง</label>
+                            <div class="input-group">
+                                <input type="number" id="modalCustomPiInput" step="any" min="0.0001" class="form-control" placeholder="เช่น 3.1416">
+                                <button type="button" onclick="selectCustomPiFromModal()" class="btn btn-brand px-4 fw-semibold">ตกลง</button>
+                            </div>
+                            <div id="modalCustomPiError" class="text-danger small mt-1 d-none">กรุณากรอกค่าพายที่มากกว่า 0 ครับ</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         Modal 2: แนะนำวิธีเปิดเว็บในมือถือ & ดาวน์โหลดไฟล์ HTML
+         ========================================================= -->
+    <div class="modal fade" id="deployGuideModal" tabindex="-1" aria-labelledby="deployGuideLabel" style="" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4xl border-0 shadow-lg p-2">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title fw-bold text-dark" id="deployGuideLabel">วิธีเปิดเว็บนี้ใน Google Chrome บนมือถือ</h5>
+                    <button type="button" onclick="closeDeployModal()" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="small text-secondary mb-3">
+                        คุณสามารถดาวน์โหลดหน้าเว็บนี้เก็บไว้เปิดในมือถือได้ทันที หรือนำขึ้นเว็บโฮสติ้งฟรีเพื่อให้มีลิงก์ URL เปิดผ่าน Google ได้ทุกเครื่องครับ:
+                    </p>
+                    <div class="p-3 rounded-4 bg-light border small text-dark mb-3">
+                        <div class="mb-2"><strong>วิธีที่ 1 (เปิดในมือถือทันที):</strong> กดปุ่ม <strong>"ดาวน์โหลดไฟล์เว็บ (index.html)"</strong> ด้านล่าง แล้วเปิดไฟล์ในแอป Google Chrome บนมือถือ</div>
+                        <div><strong>วิธีที่ 2 (ทำเป็นลิงก์ URL ออนไลน์ฟรี):</strong> นำไฟล์ <code class="bg-white px-1 py-0.5 rounded border">index.html</code> ไปลากวางในเว็บ <strong>app.netlify.com/drop</strong> จะได้ลิงก์ URL แชร์ให้เพื่อนเปิดใน Google ได้ทันที</div>
+                    </div>
+                    <div class="d-grid d-sm-flex gap-2">
+                        <button type="button" onclick="downloadHtmlFile()" class="btn btn-brand flex-grow-1 py-2.5 rounded-4 fw-semibold">
+                            ⬇ ดาวน์โหลดไฟล์เว็บ (index.html)
+                        </button>
+                        <button type="button" onclick="closeDeployModal()" class="btn btn-light border py-2.5 px-4 rounded-4 fw-semibold" data-bs-dismiss="modal">
+                            ปิด
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         ส่วนหัวเว็บ (Header) พร้อมแถบเลือกค่า π
+         ========================================================= -->
+    <header class="bg-white border-bottom sticky-top shadow-sm" style="padding-right: 0px; margin-right: 0px;">
+        <div class="container-xl py-2.5 py-sm-3">
+            <div class="row align-items-center g-2">
+                <!-- โลโก้และชื่อเว็บ -->
+                <div class="col-12 col-lg-5 d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-center gap-2.5">
+                        <div class="rounded-4 bg-brand-gradient text-white d-flex align-items-center justify-content-center fw-bold fs-5 shadow-sm flex-shrink-0" style="width: 42px; height: 42px;">
+                            ◯
+                        </div>
+                        <div>
+                            <h1 class="h6 fw-bold text-dark mb-0">เครื่องคำนวณวงกลม &amp; ทฤษฎีบทวงกลม ม.3</h1>
+                            <div class="text-muted" style="font-size: 0.72rem;">ครบทั้งพื้นที่ เส้นรอบวง กราฟ XY และสูตร ม.3 ทั้ง 12 ข้อ</div>
+                        </div>
+                    </div>
+                    <button type="button" onclick="openDeployModal()" class="btn btn-sm bg-brand-soft text-brand border-brand-soft fw-semibold rounded-3 d-lg-none text-nowrap">
+                        🌐 เปิดบนมือถือ
+                    </button>
+                </div>
+
+                <!-- แถบควบคุมค่าพาย (π) -->
+                <div class="col-12 col-lg-7 d-flex align-items-center justify-content-lg-end gap-2">
+                    <div class="d-flex align-items-center gap-1.5 bg-light p-1.5 rounded-4 border overflow-x-auto no-scrollbar flex-grow-1 flex-lg-grow-0">
+                        <span class="small fw-semibold text-secondary ps-2 text-nowrap">ค่า π:</span>
+                        <button type="button" id="piBtn-math" onclick="setPiMode('math')" class="pi-btn btn btn-sm btn-white rounded-3 text-nowrap text-secondary fw-medium">
+                            Math.PI
+                        </button>
+                        <button type="button" id="piBtn-3.14" onclick="setPiMode('3.14')" class="pi-btn btn btn-sm text-secondary fw-medium rounded-3 text-nowrap">
+                            3.14
+                        </button>
+                        <button type="button" id="piBtn-22/7" onclick="setPiMode('22/7')" class="pi-btn btn btn-sm rounded-3 text-nowrap bg-white text-brand fw-semibold shadow-sm">
+                            22/7
+                        </button>
+                        <input type="number" id="headerCustomPi" step="any" min="0.0001" placeholder="กำหนดเอง" oninput="setCustomPiHeader(this.value)" class="form-control form-control-sm rounded-3" style="width: 92px; min-width: 85px;">
+                        <span class="badge bg-brand-soft text-brand border border-brand-soft font-monospace py-2 px-2.5 rounded-3 text-nowrap">
+                            π ≈ <span id="currentPiDisplay">3.142857</span>
+                        </span>
+                    </div>
+                    <button type="button" onclick="openDeployModal()" class="btn btn-sm bg-brand-soft text-brand border-brand-soft fw-semibold rounded-3 d-none d-lg-inline-flex text-nowrap py-2 px-3">
+                        🌐 เปิดบนเว็บ/มือถือ
+                    </button>
+                </div>
+            </div>
+
+            <!-- แถบเมนูนำทาง 4 โหมด (สำหรับแท็บเล็ต & คอมพิวเตอร์) -->
+            <ul class="nav nav-pills gap-2 mt-3 d-none d-sm-flex flex-nowrap overflow-x-auto no-scrollbar" role="tablist">
+                <li class="nav-item">
+                    <button type="button" onclick="switchTab('basic')" id="tab-basic" class="nav-link text-nowrap active">
+                        1. พื้นที่และเส้นรอบวง
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button type="button" onclick="switchTab('reverse')" id="tab-reverse" class="nav-link text-nowrap">
+                        2. คำนวณย้อนกลับ (หา r, d)
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button type="button" onclick="switchTab('geometry')" id="tab-geometry" class="nav-link text-nowrap">
+                        3. ส่วนโค้ง เซกเตอร์ &amp; กราฟ
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button type="button" onclick="switchTab('m3')" id="tab-m3" class="nav-link text-nowrap">
+                        4. ทฤษฎีบทวงกลม ม.3 (12 สูตร)
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- แถบเมนูด้านล่างสำหรับมือถือ (Fixed Bottom Bar) -->
+    <nav class="navbar fixed-bottom bg-white border-top d-sm-none py-1.5 px-2 shadow-lg mobile-bottom-nav" aria-label="Mobile Navigation">
+        <div class="container-fluid px-0">
+            <div class="row g-1 w-100 mx-0 text-center">
+                <div class="col-3">
+                    <button type="button" onclick="switchTab('basic')" id="mob-tab-basic" class="nav-link w-100 d-flex flex-column align-items-center active">
+                        <span class="fs-6 lh-1 mb-1">◯</span>
+                        <span class="text-truncate w-100">พื้นที่/รอบวง</span>
+                    </button>
+                </div>
+                <div class="col-3">
+                    <button type="button" onclick="switchTab('reverse')" id="mob-tab-reverse" class="nav-link w-100 d-flex flex-column align-items-center">
+                        <span class="fs-6 lh-1 mb-1">↺</span>
+                        <span class="text-truncate w-100">คิดย้อนกลับ</span>
+                    </button>
+                </div>
+                <div class="col-3">
+                    <button type="button" onclick="switchTab('geometry')" id="mob-tab-geometry" class="nav-link w-100 d-flex flex-column align-items-center">
+                        <span class="fs-6 lh-1 mb-1">◔</span>
+                        <span class="text-truncate w-100">โค้ง/กราฟ</span>
+                    </button>
+                </div>
+                <div class="col-3">
+                    <button type="button" onclick="switchTab('m3')" id="mob-tab-m3" class="nav-link w-100 d-flex flex-column align-items-center">
+                        <span class="fs-6 lh-1 mb-1">📐</span>
+                        <span class="text-truncate w-100">สูตร ม.3 (12)</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- =========================================================
+         เนื้อหาหลัก (Main Container)
+         ========================================================= -->
+    <main class="container-xl my-4 my-sm-5 flex-grow-1">
+
+        <!-- =====================================================
+             โหมด 1: คำนวณพื้นที่วงกลมและเส้นรอบวง
+             ===================================================== -->
+        <section id="panel-basic" class="tab-panel">
+            <div class="row g-4">
+                <!-- กล่องกรอกข้อมูล -->
+                <div class="col-12 col-lg-5">
+                    <div class="card rounded-4xl border shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h2 class="h5 fw-bold text-dark mb-1">คำนวณพื้นฐานวงกลม</h2>
+                            <p class="small text-secondary mb-4">กรอกค่ารัศมี (r) เพื่อคำนวณพื้นที่และเส้นรอบวงทันที</p>
+
+                            <div class="mb-3">
+                                <label for="basicRadius" class="form-label fw-semibold small text-dark">รัศมีของวงกลม (r)</label>
+                                <input type="number" id="basicRadius" value="7" step="any" min="0.0001" oninput="updateBasicCalc()" class="form-control form-control-lg fw-semibold" placeholder="กรอกรัศมีมากกว่า 0">
+                                <div id="basicError" class="text-danger small mt-1 d-none">กรุณากรอกรัศมีที่มากกว่า 0 ครับ</div>
+                            </div>
+
+                            <div>
+                                <span class="d-block small text-muted mb-2">ตัวอย่างรัศมีด่วน:</span>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <button type="button" onclick="setBasicRadius(5)" class="btn btn-sm btn-light border rounded-3 fw-medium">r = 5</button>
+                                    <button type="button" onclick="setBasicRadius(7)" class="btn btn-sm btn-light border rounded-3 fw-medium">r = 7</button>
+                                    <button type="button" onclick="setBasicRadius(10)" class="btn btn-sm btn-light border rounded-3 fw-medium">r = 10</button>
+                                    <button type="button" onclick="setBasicRadius(14)" class="btn btn-sm btn-light border rounded-3 fw-medium">r = 14</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- การ์ดแสดงผลลัพธ์ -->
+                <div class="col-12 col-lg-7">
+                    <div class="row g-3 h-100">
+                        <!-- พื้นที่วงกลม -->
+                        <div class="col-12 col-sm-6">
+                            <div class="card rounded-4xl border-0 bg-brand-gradient text-white shadow h-100">
+                                <div class="card-body p-4 d-flex flex-column justify-content-between">
+                                    <div>
+                                        <span class="badge bg-white bg-opacity-25 rounded-pill px-3 py-1.5 mb-3">สูตร: π × r²</span>
+                                        <div class="small text-white-50">พื้นที่วงกลม (Area)</div>
+                                        <div id="basicAreaResult" class="display-6 fw-bold my-2 text-break">154.00</div>
+                                        <div id="basicAreaExact" class="small text-white-50 font-monospace">ติดค่าพาย: 49π ตารางหน่วย</div>
+                                    </div>
+                                    <div class="pt-3 mt-4 border-top border-white border-opacity-25 d-flex justify-content-between small text-white-50">
+                                        <span>รัศมี r = <strong id="basicDisplayR1" class="text-white">7</strong></span>
+                                        <span>ใช้ π ≈ <strong id="basicDisplayPi1" class="text-white">3.142857</strong></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- เส้นรอบวง -->
+                        <div class="col-12 col-sm-6">
+                            <div class="card rounded-4xl border shadow-sm h-100">
+                                <div class="card-body p-4 d-flex flex-column justify-content-between">
+                                    <div>
+                                        <span class="badge bg-success-subtle text-success rounded-pill px-3 py-1.5 mb-3">สูตร: 2 × π × r</span>
+                                        <div class="small text-secondary">ความยาวเส้นรอบวง (Circumference)</div>
+                                        <div id="basicCircumResult" class="display-6 fw-bold text-dark my-2 text-break">44.00</div>
+                                        <div id="basicCircumExact" class="small text-success font-monospace fw-medium">ติดค่าพาย: 14π หน่วย</div>
+                                    </div>
+                                    <div class="pt-3 mt-4 border-top d-flex justify-content-between small text-secondary">
+                                        <span>เส้นผ่านศูนย์กลาง (2r)</span>
+                                        <strong id="basicDiameterResult" class="text-dark">14.00 หน่วย</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             โหมด 2: คำนวณย้อนกลับหารัศมี (r) และเส้นผ่านศูนย์กลาง (d)
+             ===================================================== -->
+        <section id="panel-reverse" class="tab-panel d-none">
+            <div class="row g-4">
+                <!-- ฟอร์มคิดย้อนกลับ -->
+                <div class="col-12 col-lg-5">
+                    <div class="card rounded-4xl border shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <span class="badge bg-warning-subtle text-warning-emphasis rounded-3 mb-2">Reverse Calculation</span>
+                            <h2 class="h5 fw-bold text-dark mb-1">คำนวณย้อนกลับหารัศมี (r)</h2>
+                            <p class="small text-secondary mb-3">เลือกข้อมูลที่โจทย์กำหนดให้ เพื่อคำนวณย้อนกลับหารัศมีและค่าอื่น ๆ ที่เหลือ</p>
+
+                            <div class="mb-3">
+                                <label for="reverseModeSelect" class="form-label fw-semibold small text-dark">เลือกวิธีคิดย้อนกลับจากค่าที่ทราบ</label>
+                                <select id="reverseModeSelect" onchange="renderReverseInputs()" class="form-select bg-light fw-semibold">
+                                    <option value="area">1. หารัศมีจาก พื้นที่วงกลม (Area)</option>
+                                    <option value="circumference">2. หารัศมีจาก เส้นรอบวง (Circumference)</option>
+                                    <option value="arc">3. หารัศมีจาก ความยาวส่วนโค้ง &amp; มุมที่จุดศูนย์กลาง</option>
+                                    <option value="sector">4. หารัศมีจาก พื้นที่เซกเตอร์ &amp; มุมที่จุดศูนย์กลาง</option>
+                                </select>
+                            </div>
+
+                            <div id="reverseInputsContainer" class="mb-3">
+                    <div>
+                        <label class="form-label small fw-semibold text-dark mb-1">พื้นที่วงกลมที่ทราบ (Area)</label>
+                        <input type="number" id="revInput1" value="153.94" step="any" min="0.0001" oninput="updateReverseCalc()" class="form-control fw-semibold">
+                    </div></div>
+                            <div id="reverseError" class="text-danger small mb-3 d-none">กรุณากรอกค่าที่ถูกต้องและมากกว่า 0 ครับ</div>
+
+                            <div class="p-3 rounded-4 bg-light border">
+                                <div class="small fw-bold text-dark">สูตรที่ใช้คำนวณ:</div>
+                                <div id="reverseFormulaText" class="small font-monospace fw-bold text-brand my-1">r = √(Area / π)</div>
+                                <div id="reverseStepText" class="small text-secondary">แทนค่า: r = √(153.94 / 3.1429) = √48.9809 ≈ 7.00</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ผลลัพธ์คิดย้อนกลับ -->
+                <div class="col-12 col-lg-7">
+                    <div class="row g-3 mb-3">
+                        <div class="col-12 col-sm-4">
+                            <div class="card rounded-4xl border-0 bg-brand-gradient text-white shadow-sm h-100">
+                                <div class="card-body p-3.5 d-flex flex-column justify-content-between">
+                                    <div>
+                                        <span class="badge bg-white bg-opacity-25 rounded-pill mb-2">คำตอบหลัก</span>
+                                        <div class="small text-white-50">รัศมี (r)</div>
+                                        <div id="revRadiusResult" class="h3 fw-bold my-1 text-break">7.00</div>
+                                    </div>
+                                    <div class="pt-2 mt-2 border-top border-white border-opacity-25 small text-white-50">หน่วยความยาว</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-sm-4">
+                            <div class="card rounded-4xl border shadow-sm h-100">
+                                <div class="card-body p-3.5 d-flex flex-column justify-content-between">
+                                    <div>
+                                        <span class="badge bg-success-subtle text-success rounded-pill mb-2">d = 2r</span>
+                                        <div class="small text-secondary">เส้นผ่านศูนย์กลาง (d)</div>
+                                        <div id="revDiameterResult" class="h3 fw-bold text-dark my-1 text-break">14.00</div>
+                                    </div>
+                                    <div class="pt-2 mt-2 border-top small text-muted">หน่วยความยาว</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-sm-4">
+                            <div class="card rounded-4xl border shadow-sm h-100">
+                                <div class="card-body p-3.5 d-flex flex-column justify-content-between">
+                                    <div>
+                                        <span id="revExtraBadge" class="badge bg-warning-subtle text-warning-emphasis rounded-pill mb-2">2πr</span>
+                                        <div id="revExtraTitle" class="small text-secondary">เส้นรอบวงที่ได้</div>
+                                        <div id="revExtraResult" class="h3 fw-bold text-dark my-1 text-break">43.99</div>
+                                    </div>
+                                    <div id="revExtraUnit" class="pt-2 mt-2 border-top small text-muted">หน่วยความยาว</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- แผนภาพวงกลมแสดง r และ d -->
+                    <div class="card rounded-4xl border shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="small fw-semibold text-dark">แผนภาพสรุปขนาดรัศมี (r) และเส้นผ่านศูนย์กลาง (d)</span>
+                                <span class="small text-muted">π ≈ <span id="revPiNote">3.142857</span></span>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-center py-3 bg-light rounded-4 border">
+                                <svg id="reverseCircleSvg" viewBox="0 0 320 180" class="w-100" style="max-width: 340px; height: 175px;">
+                                    <circle cx="160" cy="90" r="64" fill="rgba(79, 70, 229, 0.1)" stroke="#4f46e5" stroke-width="2.5"></circle>
+                                    <line x1="96" y1="90" x2="224" y2="90" stroke="#10b981" stroke-width="2" stroke-dasharray="4 3"></line>
+                                    <line x1="160" y1="90" x2="205" y2="45" stroke="#e11d48" stroke-width="2.5"></line>
+                                    <circle cx="160" cy="90" r="4" fill="#312e81"></circle>
+                                    <rect x="184" y="46" width="88" height="20" rx="6" fill="#fff1f2" stroke="#fecdd3"></rect>
+                                    <text id="svgRadiusLabel" x="228" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#be123c">r = 7.00</text>
+                                    <rect x="112" y="98" width="96" height="20" rx="6" fill="#ecfdf5" stroke="#a7f3d0"></rect>
+                                    <text id="svgDiameterLabel" x="160" y="112" text-anchor="middle" font-size="11" font-weight="700" fill="#047857">d = 14.00</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             โหมด 3: ส่วนโค้ง เซกเตอร์ สมการวงกลม และกราฟระนาบ XY
+             ===================================================== -->
+        <section id="panel-geometry" class="tab-panel d-none">
+            <div class="row g-4">
+                <!-- ฟอร์มกรอกข้อมูล -->
+                <div class="col-12 col-lg-5">
+                    <div class="card rounded-4xl border shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h2 class="h5 fw-bold text-dark mb-1">ส่วนโค้ง เซกเตอร์ &amp; พิกัดวงกลม</h2>
+                            <p class="small text-secondary mb-3">ปรับค่าพารามิเตอร์เพื่อดูผลคำนวณและภาพจำลองบนระนาบ XY</p>
+
+                            <div class="row g-2.5 mb-3">
+                                <div class="col-6">
+                                    <label class="form-label small fw-semibold text-dark mb-1">รัศมีวงกลม (r)</label>
+                                    <input type="number" id="geoRadius" value="6" step="any" min="0.1" oninput="updateGeometryCalc()" class="form-control">
+                                </div>
+                                <div class="col-6">
+                                    <label class="form-label small fw-semibold text-dark mb-1">มุมที่จุดศูนย์กลาง (°)</label>
+                                    <input type="number" id="geoAngle" value="60" step="any" min="0" max="360" oninput="updateGeometryCalc()" class="form-control">
+                                </div>
+                            </div>
+
+                            <div class="pt-3 border-top mb-3">
+                                <div class="small fw-semibold text-dark mb-2">พิกัดจุดศูนย์กลางวงกลม (h, k)</div>
+                                <div class="row g-2.5">
+                                    <div class="col-6">
+                                        <label class="form-label small text-muted mb-1">พิกัด h (แกน X)</label>
+                                        <input type="number" id="geoH" value="1" step="any" oninput="updateGeometryCalc()" class="form-control">
+                                    </div>
+                                    <div class="col-6">
+                                        <label class="form-label small text-muted mb-1">พิกัด k (แกน Y)</label>
+                                        <input type="number" id="geoK" value="-1" step="any" oninput="updateGeometryCalc()" class="form-control">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="pt-3 border-top">
+                                <div class="small fw-semibold text-dark mb-2">พิกัดจุดที่ต้องการทดสอบ (x, y)</div>
+                                <div class="row g-2.5">
+                                    <div class="col-6">
+                                        <label class="form-label small text-muted mb-1">พิกัด x</label>
+                                        <input type="number" id="geoPx" value="4" step="any" oninput="updateGeometryCalc()" class="form-control">
+                                    </div>
+                                    <div class="col-6">
+                                        <label class="form-label small text-muted mb-1">พิกัด y</label>
+                                        <input type="number" id="geoPy" value="3" step="any" oninput="updateGeometryCalc()" class="form-control">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div id="geoError" class="text-danger small mt-2 d-none">กรุณากรอกรัศมีมากกว่า 0 และมุมระหว่าง 0 ถึง 360 องศาครับ</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ผลลัพธ์และกราฟ Canvas -->
+                <div class="col-12 col-lg-7">
+                    <div class="row g-3 mb-3">
+                        <div class="col-12 col-sm-6">
+                            <div class="card rounded-4 border shadow-sm">
+                                <div class="card-body p-3.5">
+                                    <div class="small text-secondary">ความยาวส่วนโค้ง (Arc Length)</div>
+                                    <div id="geoArcResult" class="h3 fw-bold text-brand my-1">6.29</div>
+                                    <div class="small text-muted">สูตร: r × θ (เรเดียน)</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <div class="card rounded-4 border shadow-sm">
+                                <div class="card-body p-3.5">
+                                    <div class="small text-secondary">พื้นที่เซกเตอร์ (Sector Area)</div>
+                                    <div id="geoSectorResult" class="h3 fw-bold text-primary my-1">18.86</div>
+                                    <div class="small text-muted">สูตร: ½ × r² × θ (เรเดียน)</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card rounded-4 border shadow-sm mb-3">
+                        <div class="card-body p-3.5">
+                            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-1 pb-2.5 border-bottom">
+                                <span class="small fw-semibold text-secondary">สมการวงกลมมาตรฐาน:</span>
+                                <code id="geoEquationResult" class="fw-bold text-dark bg-light px-3 py-1 rounded-3 border">(x - 1)² + (y + 1)² = 36.00</code>
+                            </div>
+                            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-1 pt-2.5">
+                                <span class="small fw-semibold text-secondary">ระยะห่างจากจุดทดสอบถึงจุดศูนย์กลาง:</span>
+                                <div class="d-flex align-items-center gap-2">
+                                    <span id="geoDistResult" class="small fw-bold text-dark">5.00 หน่วย</span>
+                                    <span id="geoStatusBadge" class="badge rounded-pill px-2.5 py-1.5 bg-success-subtle text-success">อยู่ภายในวงกลม</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card rounded-4xl border shadow-sm">
+                        <div class="card-body p-3.5">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="small fw-semibold text-dark">ภาพจำลองวงกลม เซกเตอร์ และตำแหน่งจุดบนระนาบ XY</span>
+                                <span class="small text-muted">ปรับขนาดอัตโนมัติ</span>
+                            </div>
+                            <div id="canvasContainer" class="w-100 bg-light rounded-4 border overflow-hidden position-relative" style="height: 270px;">
+                                <canvas id="circleCanvas" class="w-100 h-100 d-block" width="888" height="335"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             โหมด 4: ทฤษฎีบทและสูตรวงกลม ม.3 (12 ข้อ + แผนภาพ SVG)
+             ===================================================== -->
+        <section id="panel-m3" class="tab-panel d-none">
+            <!-- กล่องช่วยคำนวณตามทฤษฎี ม.3 -->
+            <div class="card rounded-4xl border shadow-sm mb-4">
+                <div class="card-body p-4">
+                    <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2 pb-3 mb-4 border-bottom">
+                        <div>
+                            <span class="badge bg-brand-soft text-brand rounded-3 mb-1">Interactive Calculator</span>
+                            <h2 class="h5 fw-bold text-dark mb-0">เครื่องมือช่วยคำนวณตามทฤษฎีบทวงกลม ม.3</h2>
+                        </div>
+                        <p class="small text-secondary mb-0">เลือกหัวข้อที่ตรงกับโจทย์ แล้วกรอกค่าที่ทราบเพื่อหาคำตอบทันที</p>
+                    </div>
+
+                    <div class="row g-4">
+                        <!-- เลือกหัวข้อ ม.3 -->
+                        <div class="col-12 col-lg-5">
+                            <label for="m3CalcSelector" class="form-label small fw-bold text-secondary text-uppercase">เลือกหัวข้อโจทย์ ม.3 (ครบทั้ง 12 สูตร)</label>
+                            <select id="m3CalcSelector" onchange="renderM3Calculator()" class="form-select bg-light fw-semibold mb-3">
+                                <option value="1">1. มุมที่จุดศูนย์กลาง กับ มุมในส่วนโค้งเดียวกัน</option>
+                                <option value="2">2. มุมในส่วนโค้งเดียวกัน</option>
+                                <option value="3">3. มุมในครึ่งวงกลม (หามุมแหลมที่เหลือ)</option>
+                                <option value="4">4. ผลบวกมุมตรงข้ามของรูปสี่เหลี่ยมแนบในวงกลม</option>
+                                <option value="5">5. มุมภายนอกของรูปสี่เหลี่ยมแนบในวงกลม</option>
+                                <option value="6">6. เส้นตั้งฉากจากจุดศูนย์กลางแบ่งครึ่งคอร์ด</option>
+                                <option value="7">7. เส้นแบ่งครึ่งคอร์ดจากจุดศูนย์กลางตั้งฉากกับคอร์ด</option>
+                                <option value="8">8. คอร์ดยาวเท่ากัน กับ ระยะห่างจากจุดศูนย์กลาง</option>
+                                <option value="9">9. เส้นสัมผัสวงกลมตั้งฉากกับรัศมี</option>
+                                <option value="10">10. ส่วนของเส้นสัมผัสจากจุดภายนอกยาวเท่ากัน</option>
+                                <option value="11">11. สูตรหาความยาวเส้นสัมผัสจากจุดภายนอก</option>
+                                <option value="12">12. มุมระหว่างเส้นสัมผัสกับคอร์ด</option>
+                            </select>
+
+                            <div class="p-3 rounded-4 bg-brand-soft border border-brand-soft small">
+                                <div class="fw-bold text-dark mb-1">สูตรที่ใช้:</div>
+                                <div id="m3FormulaHintText" class="font-monospace text-brand fw-semibold">มุมที่จุดศูนย์กลาง = 2 × มุมในส่วนโค้ง</div>
+                            </div>
+                        </div>
+
+                        <!-- พื้นที่กรอกค่า แผนภาพ และคำตอบ -->
+                        <div class="col-12 col-lg-7">
+                            <div class="p-4 rounded-4 bg-light border h-100 d-flex flex-column justify-content-between">
+                                <div class="row g-3 align-items-center">
+                                    <div id="m3InputsContainer" class="col-12 col-sm-7">
+                    <div class="mb-2.5">
+                        <label class="form-label small fw-semibold text-dark mb-1">เลือกมุมที่โจทย์กำหนดให้</label>
+                        <select id="m3_1_mode" onchange="calcM3Result()" class="form-select bg-white">
+                            <option value="inscribed">ทราบมุมในส่วนโค้ง (หา มุมที่จุดศูนย์กลาง)</option>
+                            <option value="center">ทราบมุมที่จุดศูนย์กลาง (หา มุมในส่วนโค้ง)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="form-label small fw-semibold text-dark mb-1">ขนาดมุมที่ทราบ (องศา)</label>
+                        <input type="number" id="m3_1_val" value="35" step="any" oninput="calcM3Result()" class="form-control bg-white">
+                    </div></div>
+                                    <div class="col-12 col-sm-5">
+                                        <div class="bg-white rounded-4 p-2.5 border text-center">
+                                            <div class="text-muted mb-1" style="font-size: 0.7rem;">แผนภาพประกอบทฤษฎี</div>
+                                            <div id="m3ActiveDiagram" class="mx-auto d-flex align-items-center justify-content-center" style="max-width: 185px; height: 120px;"><svg viewBox="0 0 180 120" class="w-100 h-100"><circle cx="90" cy="60" r="44" fill="rgba(79,70,229,0.06)" stroke="#4f46e5" stroke-width="2"></circle><circle cx="90" cy="60" r="2.5" fill="#1e293b"></circle><line x1="90" y1="60" x2="62" y2="96" stroke="#4f46e5" stroke-width="1.8"></line><line x1="90" y1="60" x2="118" y2="96" stroke="#4f46e5" stroke-width="1.8"></line><line x1="90" y1="16" x2="62" y2="96" stroke="#ec4899" stroke-width="1.8"></line><line x1="90" y1="16" x2="118" y2="96" stroke="#ec4899" stroke-width="1.8"></line><text x="90" y="76" text-anchor="middle" font-size="10" font-weight="700" fill="#4338ca">2θ</text><text x="90" y="34" text-anchor="middle" font-size="10" font-weight="700" fill="#db2777">θ</text></svg></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="pt-3 mt-3 border-top">
+                                    <div class="small text-secondary mb-1">ผลลัพธ์การคำนวณ:</div>
+                                    <div id="m3CalcResult" class="h5 fw-bold text-brand mb-0">มุมที่จุดศูนย์กลาง = 70.00 องศา</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- การ์ดสรุปทฤษฎีบทวงกลม ม.3 ครบทั้ง 12 ข้อ -->
+            <div>
+                <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2 mb-3">
+                    <div>
+                        <h2 class="h5 fw-bold text-dark mb-0">รวมทฤษฎีบทและสูตรวงกลม ม.3 ทั้งหมด 12 ข้อ</h2>
+                        <p class="small text-secondary mb-0">สรุปครบทุกทฤษฎีบทพร้อมแผนภาพประกอบสำหรับทบทวนและทำข้อสอบ</p>
+                    </div>
+                    <input type="text" id="theoremSearch" oninput="filterTheorems(this.value)" placeholder="ค้นหาทฤษฎี เช่น คอร์ด, สัมผัส..." class="form-control" style="max-width: 280px;">
+                </div>
+
+                <div id="theoremsGrid" class="row g-3">
+                <div class="col-12 col-md-6">
+                    <div class="card rounded-4 border shadow-sm h-100 card-hover">
+                        <div class="card-body p-3.5 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                                    <h3 class="h6 fw-bold text-dark mb-0">
+                                        <span class="text-brand me-1">1.</span>มุมที่จุดศูนย์กลาง กับ มุมในส่วนโค้งเดียวกัน
+                                    </h3>
+                                    <span class="badge bg-light text-secondary border flex-shrink-0">มุมในวงกลม</span>
+                                </div>
+                                <div class="row g-2 align-items-center mb-2">
+                                    <div class="col-12 col-sm-7">
+                                        <p class="small text-secondary mb-0">ในวงกลมเดียวกัน มุมที่จุดศูนย์กลางมีขนาดเป็น 2 เท่าของขนาดของมุมในส่วนโค้งของวงกลมที่รองรับด้วยส่วนโค้งเดียวกัน</p>
+                                    </div>
+                                    <div class="col-12 col-sm-5">
+                                        <div class="bg-light rounded-3 border p-1.5 d-flex align-items-center justify-content-center" style="height: 92px;">
+                                            <svg viewBox="0 0 180 120" class="w-100 h-100"><circle cx="90" cy="60" r="44" fill="rgba(79,70,229,0.06)" stroke="#4f46e5" stroke-width="2"></circle><circle cx="90" cy="60" r="2.5" fill="#1e293b"></circle><line x1="90" y1="60" x2="62" y2="96" stroke="#4f46e5" stroke-width="1.8"></line><line x1="90" y1="60" x2="118" y2="96" stroke="#4f46e5" stroke-width="1.8"></line><line x1="90" y1="16" x2="62" y2="96" stroke="#ec4899" stroke-width="1.8"></line><line x1="90" y1="16" x2="118" y2="96" stroke="#ec4899" stroke-width="1.8"></line><text x="90" y="76" text-anchor="middle" font-size="10" font-weight="700" fill="#4338ca">2θ</text><text x="90" y="34" text-anchor="middle" font-size="10" font-weight="700" fill="#db2777">θ</text></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-2.5 rounded-3 bg-brand-soft border border-brand-soft font-monospace small fw-semibold text-brand">
+                                สูตร: มุมที่จุดศูนย์กลาง = 2 × มุมในส่วนโค้ง
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="col-12 col-md-6">
+                    <div class="card rounded-4 border shadow-sm h-100 card-hover">
+                        <div class="card-body p-3.5 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                                    <h3 class="h6 fw-bold text-dark mb-0">
+                                        <span class="text-brand me-1">2.</span>มุมในส่วนโค้งเดียวกัน
+                                    </h3>
+                                    <span class="badge bg-light text-secondary border flex-shrink-0">มุมในวงกลม</span>
+                                </div>
+                                <div class="row g-2 align-items-center mb-2">
+                                    <div class="col-12 col-sm-7">
+                                        <p class="small text-secondary mb-0">ในวงกลมเดียวกัน มุมในส่วนโค้งของวงกลมที่รองรับด้วยส่วนโค้งเดียวกันย่อมมีขนาดเท่ากัน</p>
+                                    </div>
+                                    <div class="col-12 col-sm-5">
+                                        <div class="bg-light rounded-3 border p-1.5 d-flex align-items-center justify-content-center" style="height: 92px;">
+                                            <svg viewBox="0 0 180 120" class="w-100 h-100"><circle cx="90" cy="60" r="44" fill="rgba(79,70,229,0.06)" stroke="#4f46e5" stroke-width="2"></circle><line x1="56" y1="28" x2="60" y2="92" stroke="#6366f1" stroke-width="1.6"></line><line x1="56" y1="28" x2="124" y2="92" stroke="#6366f1" stroke-width="1.6"></line><line x1="124" y1="28" x2="60" y2="92" stroke="#ec4899" stroke-width="1.6"></line><line x1="124" y1="28" x2="124" y2="92" stroke="#ec4899" stroke-width="1.6"></line><text x="58" y="45" text-anchor="middle" font-size="10" font-weight="700" fill="#4338ca">θ₁</text><text x="122" y="45" text-anchor="middle" font-size="10" font-weight="700" fill="#db2777">θ₂</text></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-2.5 rounded-3 bg-brand-soft border border-brand-soft font-monospace small fw-semibold text-brand">
+                                สูตร: มุมที่ 1 = มุมที่ 2 = ... (องศา)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="col-12 col-md-6">
+                    <div class="card rounded-4 border shadow-sm h-100 card-hover">
+                        <div class="card-body p-3.5 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                                    <h3 class="h6 fw-bold text-dark mb-0">
+                                        <span class="text-brand me-1">3.</span>มุมในครึ่งวงกลม
+                                    </h3>
+                                    <span class="badge bg-light text-secondary border flex-shrink-0">มุมในวงกลม</span>
+                                </div>
+                                <div class="row g-2 align-items-center mb-2">
+                                    <div class="col-12 col-sm-7">
+                                        <p class="small text-secondary mb-0">มุมในครึ่งวงกลมมีขนาด 90 องศาเสมอ และผลบวกของมุมแหลมอีก 2 มุมในรูปสามเหลี่ยมนั้นเท่ากับ 90 องศา</p>
+                                    </div>
+                                    <div class="col-12 col-sm-5">
+                                        <div class="bg-light rounded-3 border p-1.5 d-flex align-items-center justify-content-center" style="height: 92px;">
+                                            <svg viewBox="0 0 180 120" class="w-100 h-100"><circle cx="90" cy="60" r="44" fill="rgba(79,70,229,0.06)" stroke="#4f46e5" stroke-width="2"></circle><line x1="46" y1="60" x2="134" y2="60" stroke="#64748b" stroke-width="2"></line><polygon points="46,60 134,60 90,16" fill="rgba(16,185,129,0.12)" stroke="#059669" stroke-width="1.8"></polygon><polyline points="84,22 90,28 96,22" fill="none" stroke="#e11d48" stroke-width="1.5"></polyline><text x="90" y="40" text-anchor="middle" font-size="10" font-weight="700" fill="#e11d48">90°</text></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-2.5 rounded-3 bg-brand-soft border border-brand-soft font-monospace small fw-semibold text-brand">
+                                สูตร: มุมในครึ่งวงกลม = 90° | มุมแหลมที่เหลือ = 90° - มุมที่ทราบ
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="col-12 col-md-6">
+                    <div class="card rounded-4 border shadow-sm h-100 card-hover">
+                        <div class="card-body p-3.5 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                                    <h3 class="h6 fw-bold text-dark mb-0">
+                                        <span class="text-brand me-1">4.</span>ผลบวกมุมตรงข้ามของรูปสี่เหลี่ยมแนบในวงกลม
+                                    </h3>
+                                    <span class="badge bg-light text-secondary border flex-shrink-0">สี่เหลี่ยมแนบใน</span>
+                                </div>
+                                <div class="row g-2 align-items-center mb-2">
+                                    <div class="col-12 col-sm-7">
+                                        <p class="small text-secondary mb-0">ผลบวกของขนาดของมุมตรงข้ามของรูปสี่เหลี่ยมแนบในวงกลมเท่ากับ 180 องศา</p>
+                                    </div>
+                                    <div class="col-12 col-sm-5">
+                                        <div class="bg-light rounded-3 border p-1.5 d-flex align-items-center justify-content-center" style="height: 92px;">
+                                            <svg viewBox="0 0 180 120" class="w-100 h-100"><circle cx="90" cy="60" r="44" fill="rgba(79,70,229,0.06)" stroke="#4f46e5" stroke-width="2"></circle><polygon points="90,16 132,52 98,103 48,74" fill="rgba(79,70,229,0.12)" stroke="#4f46e5" stroke-width="1.8"></polygon><text x="90" y="31" text-anchor="middle" font-size="10" font-weight="700" fill="#4338ca">A</text><text x="97" y="92" text-anchor="middle" font-size="10" font-weight="700" fill="#db2777">C</text><text x="61" y="73" text-anchor="middle" font-size="9" fill="#334155">A+C=180°</text></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-2.5 rounded-3 bg-brand-soft border border-brand-soft font-monospace small fw-semibold text-brand">
+                                สูตร: มุมตรงข้าม = 180° - มุมที่ทราบ
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="col-12 col-md-6">
+                    <div class="card rounded-4 border shadow-sm h-100 card-hover">
+                        <div class="card-body p-3.5 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                                    <h3 class="h6 fw-bold text-dark mb-0">
+                                        <span class="text-brand me-1">5.</span>มุมภายนอกของรูปสี่เหลี่ยมแนบในวงกลม
+                                    </h3>
+                                    <span class="badge bg-light text-secondary border flex-shrink-0">สี่เหลี่ยมแนบใน</span>
+                                </div>
+                                <div class="row g-2 align-items-center mb-2">
+                                    <div class="col-12 col-sm-7">
+                                        <p class="small text-secondary mb-0">ขนาดของมุมภายนอกของรูปสี่เหลี่ยมแนบในวงกลมเท่ากับขนาดของมุมตรงข้ามภายใน</p>
+                                    </div>
+                                    <div class="col-12 col-sm-5">
+                                        <div class="bg-light rounded-3 border p-1.5 d-flex align-items-center justify-content-center" style="height: 92px;">
+                                            <svg viewBox="0 0 180 120" class="w-100 h-100"><circle cx="90" cy="60" r="44" fill="rgba(79,70,229,0.06)" stroke="#4f46e5" stroke-width="2"></circle><polygon points="82,17 128,44 102,102 48,72" fill="rgba(79,70,229,0.1)" stroke="#4f46e5" stroke-width="1.8"></polygon><line x1="128" y1="44" x2="152" y2="58" stroke="#ec4899" stroke-width="2"></line><text x="82" y="32" text-anchor="middle" font-size="10" font-weight="700" fill="#4338ca">θ</text><text x="140" y="44" text-anchor="middle" font-size="10" font-weight="700" fill="#db2777">θ</text></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-2.5 rounded-3 bg-brand-soft border border-brand-soft font-monospace small fw-semibold text-brand">
+                                สูตร: มุมภายนอก = มุมตรงข้ามภายใน
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="col-12 col-md-6">
+                    <div class="card rounded-4 border shadow-sm h-100 card-hover">
+                        <div class="card-body p-3.5 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                                    <h3 class="h6 fw-bold text-dark mb-0">
+                                        <span class="text-brand me-1">6.</span>เส้นตั้งฉากจากจุดศูนย์กลางแบ่งครึ่งคอร์ด
+                                    </h3>
+                                    <span class="badge bg-light text-secondary border flex-shrink-0">คอร์ด</span>
+                                </div>
+                                <div class="row g-2 align-items-center mb-2">
+                                    <div class="col-12 col-sm-7">
+                                        <p class="small text-secondary mb-0">เส้นตรงที่ลากจากจุดศูนย์กลางของวงกลมมาตั้งฉากกับคอร์ดจะแบ่งครึ่งคอร์ดนั้น</p>
+                                    </div>
+                                    <div class="col-12 col-sm-5">
+                                        <div class="bg-light rounded-3 border p-1.5 d-flex align-items-center justify-content-center" style="height: 92px;">
+                                            <svg viewBox="0 0 180 120" class="w-100 h-100"><circle cx="90" cy="60" r="44" fill="rgba(79,70,229,0.06)" stroke="#4f46e5" stroke-width="2"></circle><line x1="54" y1="82" x2="126" y2="82" stroke="#0f172a" stroke-width="2.2"></line><line x1="90" y1="60" x2="90" y2="82" stroke="#e11d48" stroke-width="2"></line><line x1="90" y1="60" x2="126" y2="82" stroke="#4f46e5" stroke-width="1.6" stroke-dasharray="3 2"></line><rect x="85" y="77" width="5" height="5" fill="none" stroke="#e11d48" stroke-width="1.2"></rect><text x="112" y="67" font-size="9.5" font-weight="700" fill="#4338ca">r</text><text x="81" y="74" font-size="9.5" font-weight="700" fill="#e11d48">a</text><text x="90" y="96" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">c</text></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-2.5 rounded-3 bg-brand-soft border border-brand-soft font-monospace small fw-semibold text-brand">
+                                สูตร: r² = a² + (c / 2)²  (r = รัศมี, a = ระยะห่างคอร์ด, c = คอร์ด)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="col-12 col-md-6">
+                    <div class="card rounded-4 border shadow-sm h-100 card-hover">
+                        <div class="card-body p-3.5 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                                    <h3 class="h6 fw-bold text-dark mb-0">
+                                        <span class="text-brand me-1">7.</span>เส้นแบ่งครึ่งคอร์ดจากจุดศูนย์กลางตั้งฉากกับคอร์ด
+                                    </h3>
+                                    <span class="badge bg-light text-secondary border flex-shrink-0">คอร์ด</span>
+                                </div>
+                                <div class="row g-2 align-items-center mb-2">
+                                    <div class="col-12 col-sm-7">
+                                        <p class="small text-secondary mb-0">เส้นตรงที่ลากจากจุดศูนย์กลางของวงกลมมาแบ่งครึ่งคอร์ดย่อมตั้งฉากกับคอร์ดนั้น</p>
+                                    </div>
+                                    <div class="col-12 col-sm-5">
+                                        <div class="bg-light rounded-3 border p-1.5 d-flex align-items-center justify-content-center" style="height: 92px;">
+                                            <svg viewBox="0 0 180 120" class="w-100 h-100"><circle cx="90" cy="60" r="44" fill="rgba(79,70,229,0.06)" stroke="#4f46e5" stroke-width="2"></circle><line x1="54" y1="82" x2="126" y2="82" stroke="#0f172a" stroke-width="2.2"></line><line x1="90" y1="60" x2="90" y2="82" stroke="#10b981" stroke-width="2"></line><line x1="68" y1="80" x2="68" y2="84" stroke="#f59e0b" stroke-width="2"></line><line x1="112" y1="80" x2="112" y2="84" stroke="#f59e0b" stroke-width="2"></line><rect x="85" y="77" width="5" height="5" fill="none" stroke="#10b981" stroke-width="1.2"></rect><text x="104" y="74" font-size="9.5" font-weight="700" fill="#059669">90°</text></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-2.5 rounded-3 bg-brand-soft border border-brand-soft font-monospace small fw-semibold text-brand">
+                                สูตร: มุมระหว่างเส้นแบ่งครึ่งกับคอร์ด = 90°
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="col-12 col-md-6">
+                    <div class="card rounded-4 border shadow-sm h-100 card-hover">
+                        <div class="card-body p-3.5 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                                    <h3 class="h6 fw-bold text-dark mb-0">
+                                        <span class="text-brand me-1">8.</span>คอร์ดยาวเท่ากัน กับ ระยะห่างจากจุดศูนย์กลาง
+                                    </h3>
+                                    <span class="badge bg-light text-secondary border flex-shrink-0">คอร์ด</span>
+                                </div>
+                                <div class="row g-2 align-items-center mb-2">
+                                    <div class="col-12 col-sm-7">
+                                        <p class="small text-secondary mb-0">ในวงกลมเดียวกัน คอร์ดที่ยาวเท่ากันจะอยู่ห่างจากจุดศูนย์กลางเท่ากัน และคอร์ดที่อยู่ห่างจากจุดศูนย์กลางเท่ากันจะยาวเท่ากัน</p>
+                                    </div>
+                                    <div class="col-12 col-sm-5">
+                                        <div class="bg-light rounded-3 border p-1.5 d-flex align-items-center justify-content-center" style="height: 92px;">
+                                            <svg viewBox="0 0 180 120" class="w-100 h-100"><circle cx="90" cy="60" r="44" fill="rgba(79,70,229,0.06)" stroke="#4f46e5" stroke-width="2"></circle><circle cx="90" cy="60" r="2.5" fill="#1e293b"></circle><line x1="54" y1="36" x2="54" y2="84" stroke="#4f46e5" stroke-width="2.2"></line><line x1="126" y1="36" x2="126" y2="84" stroke="#4f46e5" stroke-width="2.2"></line><line x1="90" y1="60" x2="54" y2="60" stroke="#ec4899" stroke-width="1.6" stroke-dasharray="3 2"></line><line x1="90" y1="60" x2="126" y2="60" stroke="#ec4899" stroke-width="1.6" stroke-dasharray="3 2"></line><text x="72" y="55" text-anchor="middle" font-size="9.5" font-weight="700" fill="#db2777">d</text><text x="108" y="55" text-anchor="middle" font-size="9.5" font-weight="700" fill="#db2777">d</text></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-2.5 rounded-3 bg-brand-soft border border-brand-soft font-monospace small fw-semibold text-brand">
+                                สูตร: ถ้า c₁ = c₂ แล้ว d₁ = d₂
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="col-12 col-md-6">
+                    <div class="card rounded-4 border shadow-sm h-100 card-hover">
+                        <div class="card-body p-3.5 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                                    <h3 class="h6 fw-bold text-dark mb-0">
+                                        <span class="text-brand me-1">9.</span>เส้นสัมผัสวงกลมตั้งฉากกับรัศมี
+                                    </h3>
+                                    <span class="badge bg-light text-secondary border flex-shrink-0">เส้นสัมผัส</span>
+                                </div>
+                                <div class="row g-2 align-items-center mb-2">
+                                    <div class="col-12 col-sm-7">
+                                        <p class="small text-secondary mb-0">เส้นสัมผัสวงกลมย่อมตั้งฉากกับรัศมีของวงกลมที่จุดสัมผัสเสมอ</p>
+                                    </div>
+                                    <div class="col-12 col-sm-5">
+                                        <div class="bg-light rounded-3 border p-1.5 d-flex align-items-center justify-content-center" style="height: 92px;">
+                                            <svg viewBox="0 0 180 120" class="w-100 h-100"><circle cx="90" cy="60" r="44" fill="rgba(79,70,229,0.06)" stroke="#4f46e5" stroke-width="2"></circle><line x1="90" y1="60" x2="134" y2="60" stroke="#4f46e5" stroke-width="2"></line><line x1="134" y1="16" x2="134" y2="104" stroke="#ec4899" stroke-width="2.2"></line><rect x="129" y="55" width="5" height="5" fill="none" stroke="#ec4899" stroke-width="1.2"></rect><text x="112" y="54" text-anchor="middle" font-size="9.5" font-weight="700" fill="#4338ca">r</text><text x="148" y="64" font-size="9.5" font-weight="700" fill="#db2777">90°</text></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-2.5 rounded-3 bg-brand-soft border border-brand-soft font-monospace small fw-semibold text-brand">
+                                สูตร: มุมระหว่างเส้นสัมผัสกับรัศมีที่จุดสัมผัส = 90°
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="col-12 col-md-6">
+                    <div class="card rounded-4 border shadow-sm h-100 card-hover">
+                        <div class="card-body p-3.5 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                                    <h3 class="h6 fw-bold text-dark mb-0">
+                                        <span class="text-brand me-1">10.</span>ส่วนของเส้นสัมผัสจากจุดภายนอกยาวเท่ากัน
+                                    </h3>
+                                    <span class="badge bg-light text-secondary border flex-shrink-0">เส้นสัมผัส</span>
+                                </div>
+                                <div class="row g-2 align-items-center mb-2">
+                                    <div class="col-12 col-sm-7">
+                                        <p class="small text-secondary mb-0">ส่วนของเส้นสัมผัสที่ลากจากจุดภายนอกวงกลมจุดหนึ่งมายังวงกลมเดียวกันจะมีความยาวเท่ากันทั้ง 2 เส้น</p>
+                                    </div>
+                                    <div class="col-12 col-sm-5">
+                                        <div class="bg-light rounded-3 border p-1.5 d-flex align-items-center justify-content-center" style="height: 92px;">
+                                            <svg viewBox="0 0 180 120" class="w-100 h-100"><circle cx="90" cy="60" r="44" fill="rgba(79,70,229,0.06)" stroke="#4f46e5" stroke-width="2"></circle><line x1="126" y1="34" x2="166" y2="60" stroke="#ec4899" stroke-width="2.2"></line><line x1="126" y1="86" x2="166" y2="60" stroke="#ec4899" stroke-width="2.2"></line><text x="150" y="41" font-size="9.5" font-weight="700" fill="#db2777">L</text><text x="150" y="85" font-size="9.5" font-weight="700" fill="#db2777">L</text></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-2.5 rounded-3 bg-brand-soft border border-brand-soft font-monospace small fw-semibold text-brand">
+                                สูตร: ความยาวเส้นสัมผัสเส้นที่ 1 = ความยาวเส้นสัมผัสเส้นที่ 2
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="col-12 col-md-6">
+                    <div class="card rounded-4 border shadow-sm h-100 card-hover">
+                        <div class="card-body p-3.5 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                                    <h3 class="h6 fw-bold text-dark mb-0">
+                                        <span class="text-brand me-1">11.</span>สูตรหาความยาวเส้นสัมผัสจากจุดภายนอก
+                                    </h3>
+                                    <span class="badge bg-light text-secondary border flex-shrink-0">เส้นสัมผัส</span>
+                                </div>
+                                <div class="row g-2 align-items-center mb-2">
+                                    <div class="col-12 col-sm-7">
+                                        <p class="small text-secondary mb-0">ใช้ทฤษฎีบทพีทาโกรัสกับรูปสามเหลี่ยมมุมฉากที่เกิดจากรัศมี ระยะจุดภายนอกถึงจุดศูนย์กลาง และเส้นสัมผัส</p>
+                                    </div>
+                                    <div class="col-12 col-sm-5">
+                                        <div class="bg-light rounded-3 border p-1.5 d-flex align-items-center justify-content-center" style="height: 92px;">
+                                            <svg viewBox="0 0 180 120" class="w-100 h-100"><circle cx="90" cy="60" r="44" fill="rgba(79,70,229,0.06)" stroke="#4f46e5" stroke-width="2"></circle><circle cx="82" cy="60" r="2.5" fill="#1e293b"></circle><line x1="82" y1="60" x2="122" y2="60" stroke="#4f46e5" stroke-width="2"></line><line x1="122" y1="60" x2="156" y2="60" stroke="#10b981" stroke-width="2.2"></line><line x1="82" y1="60" x2="122" y2="24" stroke="#64748b" stroke-width="1.6" stroke-dasharray="3 2"></line><line x1="122" y1="24" x2="156" y2="60" stroke="#ec4899" stroke-width="2"></line><text x="102" y="55" text-anchor="middle" font-size="9.5" font-weight="700" fill="#4338ca">r</text><text x="122" y="75" text-anchor="middle" font-size="9.5" font-weight="700" fill="#059669">d</text><text x="146" y="38" font-size="9.5" font-weight="700" fill="#db2777">t</text></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-2.5 rounded-3 bg-brand-soft border border-brand-soft font-monospace small fw-semibold text-brand">
+                                สูตร: t = √(d² - r²)  (t = เส้นสัมผัส, d = ระยะจุดภายนอก, r = รัศมี)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="col-12 col-md-6">
+                    <div class="card rounded-4 border shadow-sm h-100 card-hover">
+                        <div class="card-body p-3.5 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                                    <h3 class="h6 fw-bold text-dark mb-0">
+                                        <span class="text-brand me-1">12.</span>มุมระหว่างเส้นสัมผัสกับคอร์ด
+                                    </h3>
+                                    <span class="badge bg-light text-secondary border flex-shrink-0">เส้นสัมผัส</span>
+                                </div>
+                                <div class="row g-2 align-items-center mb-2">
+                                    <div class="col-12 col-sm-7">
+                                        <p class="small text-secondary mb-0">มุมที่เกิดจากเส้นสัมผัสกับคอร์ดที่จุดสัมผัส ย่อมมีขนาดเท่ากับขนาดของมุมในส่วนโค้งของวงกลมที่อยู่ตรงข้ามกับคอร์ดนั้น</p>
+                                    </div>
+                                    <div class="col-12 col-sm-5">
+                                        <div class="bg-light rounded-3 border p-1.5 d-flex align-items-center justify-content-center" style="height: 92px;">
+                                            <svg viewBox="0 0 180 120" class="w-100 h-100"><circle cx="90" cy="60" r="44" fill="rgba(79,70,229,0.06)" stroke="#4f46e5" stroke-width="2"></circle><line x1="42" y1="104" x2="138" y2="104" stroke="#ec4899" stroke-width="2.2"></line><line x1="90" y1="104" x2="54" y2="34" stroke="#0f172a" stroke-width="1.8"></line><line x1="90" y1="104" x2="122" y2="29" stroke="#4f46e5" stroke-width="1.6"></line><line x1="54" y1="34" x2="122" y2="29" stroke="#4f46e5" stroke-width="1.6"></line><text x="74" y="99" font-size="9.5" font-weight="700" fill="#db2777">α</text><text x="104" y="42" font-size="9.5" font-weight="700" fill="#4338ca">α</text></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-2.5 rounded-3 bg-brand-soft border border-brand-soft font-monospace small fw-semibold text-brand">
+                                สูตร: มุมระหว่างเส้นสัมผัสกับคอร์ด = มุมในส่วนโค้งตรงข้ามคอร์ด
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ส่วนท้ายเว็บ -->
+    <footer class="bg-white border-top py-4 mt-auto">
+        <div class="container-xl text-center small text-muted">
+            โปรแกรมคำนวณวงกลมและสรุปทฤษฎีบทวงกลมระดับชั้น ม.3 • รองรับการใช้งานทั้งบนมือถือและคอมพิวเตอร์
+        </div>
+    </footer>
+
+    <!-- โหลด Bootstrap 5.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
+    <script>
+        // ==========================================
+        // 1. ตัวแปรสถานะหลักของแอปพลิเคชัน
+        // ==========================================
+        let currentPi = Math.PI;
+        let currentPiMode = 'math';
+        let piModalInstance = null;
+        let deployModalInstance = null;
+
+        // ข้อมูลทฤษฎีบทและสูตรวงกลม ม.3 ครบทั้ง 12 ข้อ
+        const m3TheoremsData = [
+            {
+                num: 1,
+                title: "มุมที่จุดศูนย์กลาง กับ มุมในส่วนโค้งเดียวกัน",
+                desc: "ในวงกลมเดียวกัน มุมที่จุดศูนย์กลางมีขนาดเป็น 2 เท่าของขนาดของมุมในส่วนโค้งของวงกลมที่รองรับด้วยส่วนโค้งเดียวกัน",
+                formula: "มุมที่จุดศูนย์กลาง = 2 × มุมในส่วนโค้ง",
+                tag: "มุมในวงกลม"
+            },
+            {
+                num: 2,
+                title: "มุมในส่วนโค้งเดียวกัน",
+                desc: "ในวงกลมเดียวกัน มุมในส่วนโค้งของวงกลมที่รองรับด้วยส่วนโค้งเดียวกันย่อมมีขนาดเท่ากัน",
+                formula: "มุมที่ 1 = มุมที่ 2 = ... (องศา)",
+                tag: "มุมในวงกลม"
+            },
+            {
+                num: 3,
+                title: "มุมในครึ่งวงกลม",
+                desc: "มุมในครึ่งวงกลมมีขนาด 90 องศาเสมอ และผลบวกของมุมแหลมอีก 2 มุมในรูปสามเหลี่ยมนั้นเท่ากับ 90 องศา",
+                formula: "มุมในครึ่งวงกลม = 90° | มุมแหลมที่เหลือ = 90° - มุมที่ทราบ",
+                tag: "มุมในวงกลม"
+            },
+            {
+                num: 4,
+                title: "ผลบวกมุมตรงข้ามของรูปสี่เหลี่ยมแนบในวงกลม",
+                desc: "ผลบวกของขนาดของมุมตรงข้ามของรูปสี่เหลี่ยมแนบในวงกลมเท่ากับ 180 องศา",
+                formula: "มุมตรงข้าม = 180° - มุมที่ทราบ",
+                tag: "สี่เหลี่ยมแนบใน"
+            },
+            {
+                num: 5,
+                title: "มุมภายนอกของรูปสี่เหลี่ยมแนบในวงกลม",
+                desc: "ขนาดของมุมภายนอกของรูปสี่เหลี่ยมแนบในวงกลมเท่ากับขนาดของมุมตรงข้ามภายใน",
+                formula: "มุมภายนอก = มุมตรงข้ามภายใน",
+                tag: "สี่เหลี่ยมแนบใน"
+            },
+            {
+                num: 6,
+                title: "เส้นตั้งฉากจากจุดศูนย์กลางแบ่งครึ่งคอร์ด",
+                desc: "เส้นตรงที่ลากจากจุดศูนย์กลางของวงกลมมาตั้งฉากกับคอร์ดจะแบ่งครึ่งคอร์ดนั้น",
+                formula: "r² = a² + (c / 2)²  (r = รัศมี, a = ระยะห่างคอร์ด, c = คอร์ด)",
+                tag: "คอร์ด"
+            },
+            {
+                num: 7,
+                title: "เส้นแบ่งครึ่งคอร์ดจากจุดศูนย์กลางตั้งฉากกับคอร์ด",
+                desc: "เส้นตรงที่ลากจากจุดศูนย์กลางของวงกลมมาแบ่งครึ่งคอร์ดย่อมตั้งฉากกับคอร์ดนั้น",
+                formula: "มุมระหว่างเส้นแบ่งครึ่งกับคอร์ด = 90°",
+                tag: "คอร์ด"
+            },
+            {
+                num: 8,
+                title: "คอร์ดยาวเท่ากัน กับ ระยะห่างจากจุดศูนย์กลาง",
+                desc: "ในวงกลมเดียวกัน คอร์ดที่ยาวเท่ากันจะอยู่ห่างจากจุดศูนย์กลางเท่ากัน และคอร์ดที่อยู่ห่างจากจุดศูนย์กลางเท่ากันจะยาวเท่ากัน",
+                formula: "ถ้า c₁ = c₂ แล้ว d₁ = d₂",
+                tag: "คอร์ด"
+            },
+            {
+                num: 9,
+                title: "เส้นสัมผัสวงกลมตั้งฉากกับรัศมี",
+                desc: "เส้นสัมผัสวงกลมย่อมตั้งฉากกับรัศมีของวงกลมที่จุดสัมผัสเสมอ",
+                formula: "มุมระหว่างเส้นสัมผัสกับรัศมีที่จุดสัมผัส = 90°",
+                tag: "เส้นสัมผัส"
+            },
+            {
+                num: 10,
+                title: "ส่วนของเส้นสัมผัสจากจุดภายนอกยาวเท่ากัน",
+                desc: "ส่วนของเส้นสัมผัสที่ลากจากจุดภายนอกวงกลมจุดหนึ่งมายังวงกลมเดียวกันจะมีความยาวเท่ากันทั้ง 2 เส้น",
+                formula: "ความยาวเส้นสัมผัสเส้นที่ 1 = ความยาวเส้นสัมผัสเส้นที่ 2",
+                tag: "เส้นสัมผัส"
+            },
+            {
+                num: 11,
+                title: "สูตรหาความยาวเส้นสัมผัสจากจุดภายนอก",
+                desc: "ใช้ทฤษฎีบทพีทาโกรัสกับรูปสามเหลี่ยมมุมฉากที่เกิดจากรัศมี ระยะจุดภายนอกถึงจุดศูนย์กลาง และเส้นสัมผัส",
+                formula: "t = √(d² - r²)  (t = เส้นสัมผัส, d = ระยะจุดภายนอก, r = รัศมี)",
+                tag: "เส้นสัมผัส"
+            },
+            {
+                num: 12,
+                title: "มุมระหว่างเส้นสัมผัสกับคอร์ด",
+                desc: "มุมที่เกิดจากเส้นสัมผัสกับคอร์ดที่จุดสัมผัส ย่อมมีขนาดเท่ากับขนาดของมุมในส่วนโค้งของวงกลมที่อยู่ตรงข้ามกับคอร์ดนั้น",
+                formula: "มุมระหว่างเส้นสัมผัสกับคอร์ด = มุมในส่วนโค้งตรงข้ามคอร์ด",
+                tag: "เส้นสัมผัส"
+            }
+        ];
+
+        // สร้างแผนภาพ SVG สำหรับทฤษฎีบทวงกลม ม.3 ทั้ง 12 ข้อ
+        function getTheoremSvg(num) {
+            const base = `<circle cx="90" cy="60" r="44" fill="rgba(79,70,229,0.06)" stroke="#4f46e5" stroke-width="2"/>`;
+            switch (num) {
+                case 1:
+                    return `<svg viewBox="0 0 180 120" class="w-100 h-100">${base}<circle cx="90" cy="60" r="2.5" fill="#1e293b"/><line x1="90" y1="60" x2="62" y2="96" stroke="#4f46e5" stroke-width="1.8"/><line x1="90" y1="60" x2="118" y2="96" stroke="#4f46e5" stroke-width="1.8"/><line x1="90" y1="16" x2="62" y2="96" stroke="#ec4899" stroke-width="1.8"/><line x1="90" y1="16" x2="118" y2="96" stroke="#ec4899" stroke-width="1.8"/><text x="90" y="76" text-anchor="middle" font-size="10" font-weight="700" fill="#4338ca">2θ</text><text x="90" y="34" text-anchor="middle" font-size="10" font-weight="700" fill="#db2777">θ</text></svg>`;
+                case 2:
+                    return `<svg viewBox="0 0 180 120" class="w-100 h-100">${base}<line x1="56" y1="28" x2="60" y2="92" stroke="#6366f1" stroke-width="1.6"/><line x1="56" y1="28" x2="124" y2="92" stroke="#6366f1" stroke-width="1.6"/><line x1="124" y1="28" x2="60" y2="92" stroke="#ec4899" stroke-width="1.6"/><line x1="124" y1="28" x2="124" y2="92" stroke="#ec4899" stroke-width="1.6"/><text x="58" y="45" text-anchor="middle" font-size="10" font-weight="700" fill="#4338ca">θ₁</text><text x="122" y="45" text-anchor="middle" font-size="10" font-weight="700" fill="#db2777">θ₂</text></svg>`;
+                case 3:
+                    return `<svg viewBox="0 0 180 120" class="w-100 h-100">${base}<line x1="46" y1="60" x2="134" y2="60" stroke="#64748b" stroke-width="2"/><polygon points="46,60 134,60 90,16" fill="rgba(16,185,129,0.12)" stroke="#059669" stroke-width="1.8"/><polyline points="84,22 90,28 96,22" fill="none" stroke="#e11d48" stroke-width="1.5"/><text x="90" y="40" text-anchor="middle" font-size="10" font-weight="700" fill="#e11d48">90°</text></svg>`;
+                case 4:
+                    return `<svg viewBox="0 0 180 120" class="w-100 h-100">${base}<polygon points="90,16 132,52 98,103 48,74" fill="rgba(79,70,229,0.12)" stroke="#4f46e5" stroke-width="1.8"/><text x="90" y="31" text-anchor="middle" font-size="10" font-weight="700" fill="#4338ca">A</text><text x="97" y="92" text-anchor="middle" font-size="10" font-weight="700" fill="#db2777">C</text><text x="61" y="73" text-anchor="middle" font-size="9" fill="#334155">A+C=180°</text></svg>`;
+                case 5:
+                    return `<svg viewBox="0 0 180 120" class="w-100 h-100">${base}<polygon points="82,17 128,44 102,102 48,72" fill="rgba(79,70,229,0.1)" stroke="#4f46e5" stroke-width="1.8"/><line x1="128" y1="44" x2="152" y2="58" stroke="#ec4899" stroke-width="2"/><text x="82" y="32" text-anchor="middle" font-size="10" font-weight="700" fill="#4338ca">θ</text><text x="140" y="44" text-anchor="middle" font-size="10" font-weight="700" fill="#db2777">θ</text></svg>`;
+                case 6:
+                    return `<svg viewBox="0 0 180 120" class="w-100 h-100">${base}<line x1="54" y1="82" x2="126" y2="82" stroke="#0f172a" stroke-width="2.2"/><line x1="90" y1="60" x2="90" y2="82" stroke="#e11d48" stroke-width="2"/><line x1="90" y1="60" x2="126" y2="82" stroke="#4f46e5" stroke-width="1.6" stroke-dasharray="3 2"/><rect x="85" y="77" width="5" height="5" fill="none" stroke="#e11d48" stroke-width="1.2"/><text x="112" y="67" font-size="9.5" font-weight="700" fill="#4338ca">r</text><text x="81" y="74" font-size="9.5" font-weight="700" fill="#e11d48">a</text><text x="90" y="96" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">c</text></svg>`;
+                case 7:
+                    return `<svg viewBox="0 0 180 120" class="w-100 h-100">${base}<line x1="54" y1="82" x2="126" y2="82" stroke="#0f172a" stroke-width="2.2"/><line x1="90" y1="60" x2="90" y2="82" stroke="#10b981" stroke-width="2"/><line x1="68" y1="80" x2="68" y2="84" stroke="#f59e0b" stroke-width="2"/><line x1="112" y1="80" x2="112" y2="84" stroke="#f59e0b" stroke-width="2"/><rect x="85" y="77" width="5" height="5" fill="none" stroke="#10b981" stroke-width="1.2"/><text x="104" y="74" font-size="9.5" font-weight="700" fill="#059669">90°</text></svg>`;
+                case 8:
+                    return `<svg viewBox="0 0 180 120" class="w-100 h-100">${base}<circle cx="90" cy="60" r="2.5" fill="#1e293b"/><line x1="54" y1="36" x2="54" y2="84" stroke="#4f46e5" stroke-width="2.2"/><line x1="126" y1="36" x2="126" y2="84" stroke="#4f46e5" stroke-width="2.2"/><line x1="90" y1="60" x2="54" y2="60" stroke="#ec4899" stroke-width="1.6" stroke-dasharray="3 2"/><line x1="90" y1="60" x2="126" y2="60" stroke="#ec4899" stroke-width="1.6" stroke-dasharray="3 2"/><text x="72" y="55" text-anchor="middle" font-size="9.5" font-weight="700" fill="#db2777">d</text><text x="108" y="55" text-anchor="middle" font-size="9.5" font-weight="700" fill="#db2777">d</text></svg>`;
+                case 9:
+                    return `<svg viewBox="0 0 180 120" class="w-100 h-100">${base}<line x1="90" y1="60" x2="134" y2="60" stroke="#4f46e5" stroke-width="2"/><line x1="134" y1="16" x2="134" y2="104" stroke="#ec4899" stroke-width="2.2"/><rect x="129" y="55" width="5" height="5" fill="none" stroke="#ec4899" stroke-width="1.2"/><text x="112" y="54" text-anchor="middle" font-size="9.5" font-weight="700" fill="#4338ca">r</text><text x="148" y="64" font-size="9.5" font-weight="700" fill="#db2777">90°</text></svg>`;
+                case 10:
+                    return `<svg viewBox="0 0 180 120" class="w-100 h-100">${base}<line x1="126" y1="34" x2="166" y2="60" stroke="#ec4899" stroke-width="2.2"/><line x1="126" y1="86" x2="166" y2="60" stroke="#ec4899" stroke-width="2.2"/><text x="150" y="41" font-size="9.5" font-weight="700" fill="#db2777">L</text><text x="150" y="85" font-size="9.5" font-weight="700" fill="#db2777">L</text></svg>`;
+                case 11:
+                    return `<svg viewBox="0 0 180 120" class="w-100 h-100">${base}<circle cx="82" cy="60" r="2.5" fill="#1e293b"/><line x1="82" y1="60" x2="122" y2="60" stroke="#4f46e5" stroke-width="2"/><line x1="122" y1="60" x2="156" y2="60" stroke="#10b981" stroke-width="2.2"/><line x1="82" y1="60" x2="122" y2="24" stroke="#64748b" stroke-width="1.6" stroke-dasharray="3 2"/><line x1="122" y1="24" x2="156" y2="60" stroke="#ec4899" stroke-width="2"/><text x="102" y="55" text-anchor="middle" font-size="9.5" font-weight="700" fill="#4338ca">r</text><text x="122" y="75" text-anchor="middle" font-size="9.5" font-weight="700" fill="#059669">d</text><text x="146" y="38" font-size="9.5" font-weight="700" fill="#db2777">t</text></svg>`;
+                case 12:
+                default:
+                    return `<svg viewBox="0 0 180 120" class="w-100 h-100">${base}<line x1="42" y1="104" x2="138" y2="104" stroke="#ec4899" stroke-width="2.2"/><line x1="90" y1="104" x2="54" y2="34" stroke="#0f172a" stroke-width="1.8"/><line x1="90" y1="104" x2="122" y2="29" stroke="#4f46e5" stroke-width="1.6"/><line x1="54" y1="34" x2="122" y2="29" stroke="#4f46e5" stroke-width="1.6"/><text x="74" y="99" font-size="9.5" font-weight="700" fill="#db2777">α</text><text x="104" y="42" font-size="9.5" font-weight="700" fill="#4338ca">α</text></svg>`;
+            }
+        }
+
+        // ==========================================
+        // 2. การจัดการค่าพาย (π) และ Modal
+        // ==========================================
+        function forceCloseModalElement(modalId) {
+            const el = document.getElementById(modalId);
+            if (!el) return;
+            el.classList.remove('show');
+            el.style.display = 'none';
+            el.setAttribute('aria-hidden', 'true');
+            el.removeAttribute('aria-modal');
+            el.removeAttribute('role');
+        }
+
+        function cleanupModalBackdrops() {
+            document.querySelectorAll('.modal-backdrop').forEach(b => b.remove());
+            document.body.classList.remove('modal-open');
+            document.body.style.overflow = '';
+            document.body.style.paddingRight = '';
+        }
+
+        function openDeployModal() {
+            if (deployModalInstance) {
+                deployModalInstance.show();
+            } else {
+                const el = document.getElementById('deployGuideModal');
+                if (el && typeof bootstrap !== 'undefined') {
+                    deployModalInstance = new bootstrap.Modal(el);
+                    deployModalInstance.show();
+                }
+            }
+        }
+
+        function closeDeployModal() {
+            if (deployModalInstance) deployModalInstance.hide();
+            forceCloseModalElement('deployGuideModal');
+            cleanupModalBackdrops();
+        }
+
+        function selectPiAndClose(mode) {
+            setPiMode(mode);
+            if (piModalInstance) piModalInstance.hide();
+            forceCloseModalElement('piWelcomeModal');
+            cleanupModalBackdrops();
+        }
+
+        function selectCustomPiFromModal() {
+            const input = document.getElementById('modalCustomPiInput');
+            const errEl = document.getElementById('modalCustomPiError');
+            const val = parseFloat(input.value);
+            if (isNaN(val) || val <= 0) {
+                errEl.classList.remove('d-none');
+                return;
+            }
+            errEl.classList.add('d-none');
+            currentPiMode = 'custom';
+            currentPi = val;
+            document.getElementById('headerCustomPi').value = val;
+            updatePiUI();
+            if (piModalInstance) piModalInstance.hide();
+            forceCloseModalElement('piWelcomeModal');
+            cleanupModalBackdrops();
+        }
+
+        function setPiMode(mode) {
+            currentPiMode = mode;
+            if (mode === 'math') currentPi = Math.PI;
+            else if (mode === '3.14') currentPi = 3.14;
+            else if (mode === '22/7') currentPi = 22 / 7;
+            document.getElementById('headerCustomPi').value = '';
+            updatePiUI();
+        }
+
+        function setCustomPiHeader(rawVal) {
+            const val = parseFloat(rawVal);
+            if (!isNaN(val) && val > 0) {
+                currentPiMode = 'custom';
+                currentPi = val;
+                updatePiUI();
+            }
+        }
+
+        function updatePiUI() {
+            document.getElementById('currentPiDisplay').textContent = currentPi.toFixed(6);
+            document.querySelectorAll('.pi-btn').forEach(btn => {
+                btn.classList.remove('bg-white', 'text-brand', 'fw-semibold', 'shadow-sm');
+                btn.classList.add('text-secondary', 'fw-medium');
+            });
+            if (currentPiMode !== 'custom') {
+                const activeBtn = document.getElementById(`piBtn-${currentPiMode}`);
+                if (activeBtn) {
+                    activeBtn.classList.add('bg-white', 'text-brand', 'fw-semibold', 'shadow-sm');
+                    activeBtn.classList.remove('text-secondary', 'fw-medium');
+                }
+            }
+            updateBasicCalc();
+            updateReverseCalc();
+            updateGeometryCalc();
+        }
+
+        // ==========================================
+        // 3. การสลับแท็บเมนูหลัก (คอม + มือถือ)
+        // ==========================================
+        function switchTab(tabName) {
+            document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('d-none'));
+            document.getElementById(`panel-${tabName}`).classList.remove('d-none');
+
+            document.querySelectorAll('.nav-pills .nav-link').forEach(b => b.classList.remove('active'));
+            const activeTab = document.getElementById(`tab-${tabName}`);
+            if (activeTab) activeTab.classList.add('active');
+
+            document.querySelectorAll('.mobile-bottom-nav .nav-link').forEach(b => b.classList.remove('active'));
+            const activeMobTab = document.getElementById(`mob-tab-${tabName}`);
+            if (activeMobTab) activeMobTab.classList.add('active');
+
+            if (tabName === 'geometry') {
+                requestAnimationFrame(() => updateGeometryCalc());
+            }
+        }
+
+        function downloadHtmlFile() {
+            const clonedDoc = document.documentElement.cloneNode(true);
+            clonedDoc.querySelectorAll('.modal').forEach(m => {
+                m.classList.remove('show');
+                m.style.display = '';
+                m.setAttribute('aria-hidden', 'true');
+                m.removeAttribute('aria-modal');
+                m.removeAttribute('role');
+            });
+            clonedDoc.querySelectorAll('.modal-backdrop').forEach(b => b.remove());
+            const clonedBody = clonedDoc.querySelector('body');
+            if (clonedBody) {
+                clonedBody.classList.remove('modal-open');
+                clonedBody.style.overflow = '';
+                clonedBody.style.paddingRight = '';
+            }
+
+            const htmlContent = '<!DOCTYPE html>\n' + clonedDoc.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'index.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        // ==========================================
+        // 4. โหมด 1: คำนวณพื้นที่วงกลมและเส้นรอบวง
+        // ==========================================
+        function setBasicRadius(val) {
+            document.getElementById('basicRadius').value = val;
+            updateBasicCalc();
+        }
+
+        function updateBasicCalc() {
+            const r = parseFloat(document.getElementById('basicRadius').value);
+            const errEl = document.getElementById('basicError');
+
+            if (isNaN(r) || r <= 0) {
+                errEl.classList.remove('d-none');
+                document.getElementById('basicAreaResult').textContent = '-';
+                document.getElementById('basicCircumResult').textContent = '-';
+                return;
+            }
+            errEl.classList.add('d-none');
+
+            const area = currentPi * r * r;
+            const circum = 2 * currentPi * r;
+            const diameter = 2 * r;
+
+            document.getElementById('basicAreaResult').textContent = area.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 4 });
+            document.getElementById('basicCircumResult').textContent = circum.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 4 });
+            document.getElementById('basicDiameterResult').textContent = `${diameter.toFixed(2)} หน่วย`;
+
+            const rSq = Number.isInteger(r * r) ? (r * r) : (r * r).toFixed(2);
+            const twoR = Number.isInteger(2 * r) ? (2 * r) : (2 * r).toFixed(2);
+            document.getElementById('basicAreaExact').textContent = `ติดค่าพาย: ${rSq}π ตารางหน่วย`;
+            document.getElementById('basicCircumExact').textContent = `ติดค่าพาย: ${twoR}π หน่วย`;
+
+            document.getElementById('basicDisplayR1').textContent = r;
+            document.getElementById('basicDisplayPi1').textContent = currentPi.toFixed(6);
+        }
+
+        // ==========================================
+        // 5. โหมด 2: คำนวณย้อนกลับหารัศมี (r) และเส้นผ่านศูนย์กลาง (d)
+        // ==========================================
+        function renderReverseInputs() {
+            const mode = document.getElementById('reverseModeSelect').value;
+            const container = document.getElementById('reverseInputsContainer');
+            const formulaEl = document.getElementById('reverseFormulaText');
+
+            if (mode === 'area') {
+                formulaEl.textContent = 'r = √(Area / π)';
+                container.innerHTML = `
+                    <div>
+                        <label class="form-label small fw-semibold text-dark mb-1">พื้นที่วงกลมที่ทราบ (Area)</label>
+                        <input type="number" id="revInput1" value="153.94" step="any" min="0.0001" oninput="updateReverseCalc()" class="form-control fw-semibold">
+                    </div>`;
+            } else if (mode === 'circumference') {
+                formulaEl.textContent = 'r = Circumference / (2π)';
+                container.innerHTML = `
+                    <div>
+                        <label class="form-label small fw-semibold text-dark mb-1">ความยาวเส้นรอบวงที่ทราบ (Circumference)</label>
+                        <input type="number" id="revInput1" value="43.98" step="any" min="0.0001" oninput="updateReverseCalc()" class="form-control fw-semibold">
+                    </div>`;
+            } else if (mode === 'arc') {
+                formulaEl.textContent = 'r = s / θ_rad   (เมื่อ θ_rad = θ° × π / 180)';
+                container.innerHTML = `
+                    <div class="mb-2">
+                        <label class="form-label small fw-semibold text-dark mb-1">ความยาวส่วนโค้งที่ทราบ (s)</label>
+                        <input type="number" id="revInput1" value="6.28" step="any" min="0.0001" oninput="updateReverseCalc()" class="form-control fw-semibold">
+                    </div>
+                    <div>
+                        <label class="form-label small fw-semibold text-dark mb-1">มุมที่จุดศูนย์กลาง (องศา)</label>
+                        <input type="number" id="revInput2" value="60" step="any" min="0.01" max="360" oninput="updateReverseCalc()" class="form-control fw-semibold">
+                    </div>`;
+            } else if (mode === 'sector') {
+                formulaEl.textContent = 'r = √(2 × Area_sector / θ_rad)';
+                container.innerHTML = `
+                    <div class="mb-2">
+                        <label class="form-label small fw-semibold text-dark mb-1">พื้นที่เซกเตอร์ที่ทราบ (Sector Area)</label>
+                        <input type="number" id="revInput1" value="18.85" step="any" min="0.0001" oninput="updateReverseCalc()" class="form-control fw-semibold">
+                    </div>
+                    <div>
+                        <label class="form-label small fw-semibold text-dark mb-1">มุมที่จุดศูนย์กลาง (องศา)</label>
+                        <input type="number" id="revInput2" value="60" step="any" min="0.01" max="360" oninput="updateReverseCalc()" class="form-control fw-semibold">
+                    </div>`;
+            }
+            updateReverseCalc();
+        }
+
+        function updateReverseCalc() {
+            const mode = document.getElementById('reverseModeSelect').value;
+            const errEl = document.getElementById('reverseError');
+            const stepEl = document.getElementById('reverseStepText');
+            const val1 = parseFloat(document.getElementById('revInput1')?.value);
+            const val2 = parseFloat(document.getElementById('revInput2')?.value);
+
+            let r = NaN;
+            if (mode === 'area') {
+                if (isNaN(val1) || val1 <= 0) { errEl.classList.remove('d-none'); return; }
+                errEl.classList.add('d-none');
+                r = Math.sqrt(val1 / currentPi);
+                const circum = 2 * currentPi * r;
+                stepEl.textContent = `แทนค่า: r = √(${val1} / ${currentPi.toFixed(4)}) = √${(val1 / currentPi).toFixed(4)} ≈ ${r.toFixed(2)}`;
+                document.getElementById('revExtraBadge').textContent = '2πr';
+                document.getElementById('revExtraTitle').textContent = 'เส้นรอบวงที่ได้';
+                document.getElementById('revExtraResult').textContent = circum.toFixed(2);
+                document.getElementById('revExtraUnit').textContent = 'หน่วยความยาว';
+            } else if (mode === 'circumference') {
+                if (isNaN(val1) || val1 <= 0) { errEl.classList.remove('d-none'); return; }
+                errEl.classList.add('d-none');
+                r = val1 / (2 * currentPi);
+                const area = currentPi * r * r;
+                stepEl.textContent = `แทนค่า: r = ${val1} / (2 × ${currentPi.toFixed(4)}) ≈ ${r.toFixed(2)}`;
+                document.getElementById('revExtraBadge').textContent = 'πr²';
+                document.getElementById('revExtraTitle').textContent = 'พื้นที่วงกลมที่ได้';
+                document.getElementById('revExtraResult').textContent = area.toFixed(2);
+                document.getElementById('revExtraUnit').textContent = 'ตารางหน่วย';
+            } else if (mode === 'arc') {
+                if (isNaN(val1) || val1 <= 0 || isNaN(val2) || val2 <= 0 || val2 > 360) { errEl.classList.remove('d-none'); return; }
+                errEl.classList.add('d-none');
+                const rad = val2 * (currentPi / 180.0);
+                r = val1 / rad;
+                const sector = 0.5 * r * r * rad;
+                stepEl.textContent = `มุม ${val2}° = ${rad.toFixed(4)} เรเดียน → r = ${val1} / ${rad.toFixed(4)} ≈ ${r.toFixed(2)}`;
+                document.getElementById('revExtraBadge').textContent = '½r²θ';
+                document.getElementById('revExtraTitle').textContent = 'พื้นที่เซกเตอร์ที่ได้';
+                document.getElementById('revExtraResult').textContent = sector.toFixed(2);
+                document.getElementById('revExtraUnit').textContent = 'ตารางหน่วย';
+            } else if (mode === 'sector') {
+                if (isNaN(val1) || val1 <= 0 || isNaN(val2) || val2 <= 0 || val2 > 360) { errEl.classList.remove('d-none'); return; }
+                errEl.classList.add('d-none');
+                const rad = val2 * (currentPi / 180.0);
+                r = Math.sqrt((2 * val1) / rad);
+                const arc = r * rad;
+                stepEl.textContent = `มุม ${val2}° = ${rad.toFixed(4)} เรเดียน → r = √((2 × ${val1}) / ${rad.toFixed(4)}) ≈ ${r.toFixed(2)}`;
+                document.getElementById('revExtraBadge').textContent = 'rθ';
+                document.getElementById('revExtraTitle').textContent = 'ความยาวส่วนโค้งที่ได้';
+                document.getElementById('revExtraResult').textContent = arc.toFixed(2);
+                document.getElementById('revExtraUnit').textContent = 'หน่วยความยาว';
+            }
+
+            const d = 2 * r;
+            document.getElementById('revRadiusResult').textContent = r.toFixed(2);
+            document.getElementById('revDiameterResult').textContent = d.toFixed(2);
+            document.getElementById('revPiNote').textContent = currentPi.toFixed(6);
+            document.getElementById('svgRadiusLabel').textContent = `r = ${r.toFixed(2)}`;
+            document.getElementById('svgDiameterLabel').textContent = `d = ${d.toFixed(2)}`;
+        }
+
+        // ==========================================
+        // 6. โหมด 3: ส่วนโค้ง เซกเตอร์ สมการวงกลม และกราฟ Canvas
+        // ==========================================
+        function updateGeometryCalc() {
+            const r = parseFloat(document.getElementById('geoRadius').value);
+            const deg = parseFloat(document.getElementById('geoAngle').value);
+            const h = parseFloat(document.getElementById('geoH').value) || 0;
+            const k = parseFloat(document.getElementById('geoK').value) || 0;
+            const px = parseFloat(document.getElementById('geoPx').value) || 0;
+            const py = parseFloat(document.getElementById('geoPy').value) || 0;
+            const errEl = document.getElementById('geoError');
+
+            if (isNaN(r) || r <= 0 || isNaN(deg) || deg < 0 || deg > 360) {
+                errEl.classList.remove('d-none');
+                return;
+            }
+            errEl.classList.add('d-none');
+
+            const rad = deg * (currentPi / 180.0);
+            const arcLength = r * rad;
+            const sectorArea = 0.5 * r * r * rad;
+
+            document.getElementById('geoArcResult').textContent = arcLength.toFixed(2);
+            document.getElementById('geoSectorResult').textContent = sectorArea.toFixed(2);
+
+            const xPart = h === 0 ? 'x²' : (h > 0 ? `(x - ${h})²` : `(x + ${Math.abs(h)})²`);
+            const yPart = k === 0 ? 'y²' : (k > 0 ? `(y - ${k})²` : `(y + ${Math.abs(k)})²`);
+            document.getElementById('geoEquationResult').textContent = `${xPart} + ${yPart} = ${(r * r).toFixed(2)}`;
+
+            const dist = Math.hypot(px - h, py - k);
+            document.getElementById('geoDistResult').textContent = `${dist.toFixed(2)} หน่วย`;
+
+            const badge = document.getElementById('geoStatusBadge');
+            badge.className = 'badge rounded-pill px-2.5 py-1.5 ';
+            if (Math.abs(dist - r) < 1e-6) {
+                badge.textContent = 'อยู่บนเส้นรอบวง';
+                badge.classList.add('bg-warning-subtle', 'text-warning-emphasis');
+            } else if (dist < r) {
+                badge.textContent = 'อยู่ภายในวงกลม';
+                badge.classList.add('bg-success-subtle', 'text-success');
+            } else {
+                badge.textContent = 'อยู่ภายนอกวงกลม';
+                badge.classList.add('bg-danger-subtle', 'text-danger');
+            }
+
+            drawCircleCanvas(h, k, r, deg, px, py);
+        }
+
+        function drawCircleCanvas(h, k, r, deg, px, py) {
+            const container = document.getElementById('canvasContainer');
+            const canvas = document.getElementById('circleCanvas');
+            if (!container || !canvas || container.clientWidth === 0) return;
+
+            const dpr = window.devicePixelRatio || 1;
+            const width = container.clientWidth;
+            const height = container.clientHeight;
+            canvas.width = width * dpr;
+            canvas.height = height * dpr;
+
+            const ctx = canvas.getContext('2d');
+            ctx.scale(dpr, dpr);
+            ctx.clearRect(0, 0, width, height);
+
+            const maxExtent = Math.max(
+                Math.abs(h) + r,
+                Math.abs(k) + r,
+                Math.abs(px),
+                Math.abs(py),
+                5
+            ) * 1.25;
+
+            const scale = Math.min(width, height) / (2 * maxExtent);
+            const originX = width / 2;
+            const originY = height / 2;
+
+            const toCanvasX = (x) => originX + x * scale;
+            const toCanvasY = (y) => originY - y * scale;
+
+            // ตารางกริดระนาบ XY
+            ctx.strokeStyle = '#e2e8f0';
+            ctx.lineWidth = 1;
+            const step = maxExtent > 20 ? 5 : (maxExtent > 10 ? 2 : 1);
+            for (let gx = -Math.ceil(maxExtent); gx <= Math.ceil(maxExtent); gx += step) {
+                ctx.beginPath();
+                ctx.moveTo(toCanvasX(gx), 0);
+                ctx.lineTo(toCanvasX(gx), height);
+                ctx.stroke();
+            }
+            for (let gy = -Math.ceil(maxExtent); gy <= Math.ceil(maxExtent); gy += step) {
+                ctx.beginPath();
+                ctx.moveTo(0, toCanvasY(gy));
+                ctx.lineTo(width, toCanvasY(gy));
+                ctx.stroke();
+            }
+
+            // แกน X และแกน Y
+            ctx.strokeStyle = '#94a3b8';
+            ctx.lineWidth = 1.5;
+            ctx.beginPath();
+            ctx.moveTo(0, originY);
+            ctx.lineTo(width, originY);
+            ctx.moveTo(originX, 0);
+            ctx.lineTo(originX, height);
+            ctx.stroke();
+
+            const cx = toCanvasX(h);
+            const cy = toCanvasY(k);
+            const cr = r * scale;
+
+            // พื้นที่เซกเตอร์ตามมุม deg
+            if (deg > 0) {
+                ctx.beginPath();
+                ctx.moveTo(cx, cy);
+                ctx.arc(cx, cy, cr, 0, -(deg * Math.PI / 180), true);
+                ctx.closePath();
+                ctx.fillStyle = 'rgba(79, 70, 229, 0.22)';
+                ctx.fill();
+            }
+
+            // เส้นรอบวงกลม
+            ctx.beginPath();
+            ctx.arc(cx, cy, cr, 0, Math.PI * 2);
+            ctx.strokeStyle = '#4f46e5';
+            ctx.lineWidth = 2.5;
+            ctx.stroke();
+
+            // จุดศูนย์กลาง (h, k)
+            ctx.beginPath();
+            ctx.arc(cx, cy, 4, 0, Math.PI * 2);
+            ctx.fillStyle = '#312e81';
+            ctx.fill();
+            ctx.font = '600 11px Prompt, sans-serif';
+            ctx.fillStyle = '#312e81';
+            ctx.fillText(`C(${h}, ${k})`, cx + 6, cy - 6);
+
+            // จุดทดสอบ (px, py)
+            const testX = toCanvasX(px);
+            const testY = toCanvasY(py);
+            ctx.beginPath();
+            ctx.setLineDash([4, 4]);
+            ctx.moveTo(cx, cy);
+            ctx.lineTo(testX, testY);
+            ctx.strokeStyle = '#ec4899';
+            ctx.lineWidth = 1.5;
+            ctx.stroke();
+            ctx.setLineDash([]);
+
+            ctx.beginPath();
+            ctx.arc(testX, testY, 5, 0, Math.PI * 2);
+            ctx.fillStyle = '#e11d48';
+            ctx.fill();
+            ctx.fillStyle = '#be123c';
+            ctx.fillText(`P(${px}, ${py})`, testX + 7, testY - 6);
+        }
+
+        // ==========================================
+        // 7. โหมด 4: ทฤษฎีบทและสูตรวงกลม ม.3 (12 ข้อ)
+        // ==========================================
+        function renderTheoremsGrid(list) {
+            const grid = document.getElementById('theoremsGrid');
+            grid.innerHTML = list.map(item => `
+                <div class="col-12 col-md-6">
+                    <div class="card rounded-4 border shadow-sm h-100 card-hover">
+                        <div class="card-body p-3.5 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                                    <h3 class="h6 fw-bold text-dark mb-0">
+                                        <span class="text-brand me-1">${item.num}.</span>${item.title}
+                                    </h3>
+                                    <span class="badge bg-light text-secondary border flex-shrink-0">${item.tag}</span>
+                                </div>
+                                <div class="row g-2 align-items-center mb-2">
+                                    <div class="col-12 col-sm-7">
+                                        <p class="small text-secondary mb-0">${item.desc}</p>
+                                    </div>
+                                    <div class="col-12 col-sm-5">
+                                        <div class="bg-light rounded-3 border p-1.5 d-flex align-items-center justify-content-center" style="height: 92px;">
+                                            ${getTheoremSvg(item.num)}
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-2.5 rounded-3 bg-brand-soft border border-brand-soft font-monospace small fw-semibold text-brand">
+                                สูตร: ${item.formula}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterTheorems(keyword) {
+            const q = keyword.trim().toLowerCase();
+            if (!q) {
+                renderTheoremsGrid(m3TheoremsData);
+                return;
+            }
+            const filtered = m3TheoremsData.filter(t =>
+                t.title.toLowerCase().includes(q) ||
+                t.desc.toLowerCase().includes(q) ||
+                t.formula.toLowerCase().includes(q) ||
+                t.tag.toLowerCase().includes(q)
+            );
+            renderTheoremsGrid(filtered);
+        }
+
+        function renderM3Calculator() {
+            const selected = parseInt(document.getElementById('m3CalcSelector').value, 10);
+            const container = document.getElementById('m3InputsContainer');
+            const hintEl = document.getElementById('m3FormulaHintText');
+            const diagramEl = document.getElementById('m3ActiveDiagram');
+
+            if (diagramEl) diagramEl.innerHTML = getTheoremSvg(selected);
+            const th = m3TheoremsData.find(item => item.num === selected);
+            if (th) hintEl.textContent = th.formula;
+
+            if (selected === 1) {
+                container.innerHTML = `
+                    <div class="mb-2.5">
+                        <label class="form-label small fw-semibold text-dark mb-1">เลือกมุมที่โจทย์กำหนดให้</label>
+                        <select id="m3_1_mode" onchange="calcM3Result()" class="form-select bg-white">
+                            <option value="inscribed">ทราบมุมในส่วนโค้ง (หา มุมที่จุดศูนย์กลาง)</option>
+                            <option value="center">ทราบมุมที่จุดศูนย์กลาง (หา มุมในส่วนโค้ง)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="form-label small fw-semibold text-dark mb-1">ขนาดมุมที่ทราบ (องศา)</label>
+                        <input type="number" id="m3_1_val" value="35" step="any" oninput="calcM3Result()" class="form-control bg-white">
+                    </div>`;
+            } else if (selected === 2) {
+                container.innerHTML = `
+                    <div>
+                        <label class="form-label small fw-semibold text-dark mb-1">ขนาดมุมที่ 1 ในส่วนโค้ง (องศา)</label>
+                        <input type="number" id="m3_2_val" value="42" step="any" oninput="calcM3Result()" class="form-control bg-white">
+                    </div>`;
+            } else if (selected === 3) {
+                container.innerHTML = `
+                    <div>
+                        <label class="form-label small fw-semibold text-dark mb-1">ขนาดมุมแหลม 1 มุมในสามเหลี่ยม (องศา)</label>
+                        <input type="number" id="m3_3_val" value="32" step="any" oninput="calcM3Result()" class="form-control bg-white">
+                    </div>`;
+            } else if (selected === 4) {
+                container.innerHTML = `
+                    <div>
+                        <label class="form-label small fw-semibold text-dark mb-1">ขนาดมุมภายในที่ทราบ (องศา)</label>
+                        <input type="number" id="m3_4_val" value="105" step="any" oninput="calcM3Result()" class="form-control bg-white">
+                    </div>`;
+            } else if (selected === 5) {
+                container.innerHTML = `
+                    <div>
+                        <label class="form-label small fw-semibold text-dark mb-1">ขนาดมุมภายในตรงข้าม หรือ มุมภายนอกที่ทราบ (องศา)</label>
+                        <input type="number" id="m3_5_val" value="78" step="any" oninput="calcM3Result()" class="form-control bg-white">
+                    </div>`;
+            } else if (selected === 6) {
+                container.innerHTML = `
+                    <div class="mb-2.5">
+                        <label class="form-label small fw-semibold text-dark mb-1">สิ่งที่ต้องการหา</label>
+                        <select id="m3_6_mode" onchange="calcM3Result()" class="form-select bg-white">
+                            <option value="chord">หาความยาวคอร์ดทั้งหมด (c)</option>
+                            <option value="dist">หาระยะห่างจากจุดศูนย์กลางถึงคอร์ด (a)</option>
+                        </select>
+                    </div>
+                    <div class="row g-2">
+                        <div class="col-6">
+                            <label class="form-label small fw-semibold text-dark mb-1">รัศมีวงกลม (r)</label>
+                            <input type="number" id="m3_6_r" value="10" step="any" oninput="calcM3Result()" class="form-control bg-white">
+                        </div>
+                        <div class="col-6">
+                            <label id="m3_6_secondLabel" class="form-label small fw-semibold text-dark mb-1">ระยะห่างถึงคอร์ด (a)</label>
+                            <input type="number" id="m3_6_val2" value="6" step="any" oninput="calcM3Result()" class="form-control bg-white">
+                        </div>
+                    </div>`;
+            } else if (selected === 7) {
+                container.innerHTML = `
+                    <div class="row g-2">
+                        <div class="col-6">
+                            <label class="form-label small fw-semibold text-dark mb-1">ความยาวคอร์ดทั้งหมด (c)</label>
+                            <input type="number" id="m3_7_c" value="16" step="any" oninput="calcM3Result()" class="form-control bg-white">
+                        </div>
+                        <div class="col-6">
+                            <label class="form-label small fw-semibold text-dark mb-1">มุมแหลมที่จุดศูนย์กลาง (°)</label>
+                            <input type="number" id="m3_7_ang" value="53" step="any" oninput="calcM3Result()" class="form-control bg-white">
+                        </div>
+                    </div>`;
+            } else if (selected === 8) {
+                container.innerHTML = `
+                    <div class="row g-2">
+                        <div class="col-6">
+                            <label class="form-label small fw-semibold text-dark mb-1">ความยาวคอร์ดที่ 1 (c₁)</label>
+                            <input type="number" id="m3_8_c1" value="12" step="any" oninput="calcM3Result()" class="form-control bg-white">
+                        </div>
+                        <div class="col-6">
+                            <label class="form-label small fw-semibold text-dark mb-1">ระยะห่างคอร์ดที่ 1 (d₁)</label>
+                            <input type="number" id="m3_8_d1" value="5" step="any" oninput="calcM3Result()" class="form-control bg-white">
+                        </div>
+                    </div>`;
+            } else if (selected === 9) {
+                container.innerHTML = `
+                    <div>
+                        <label class="form-label small fw-semibold text-dark mb-1">มุมที่จุดศูนย์กลางในสามเหลี่ยมมุมฉาก (องศา)</label>
+                        <input type="number" id="m3_9_ang" value="40" step="any" oninput="calcM3Result()" class="form-control bg-white">
+                    </div>`;
+            } else if (selected === 10) {
+                container.innerHTML = `
+                    <div>
+                        <label class="form-label small fw-semibold text-dark mb-1">ความยาวส่วนของเส้นสัมผัสเส้นที่ 1 (หน่วย)</label>
+                        <input type="number" id="m3_10_len" value="15" step="any" oninput="calcM3Result()" class="form-control bg-white">
+                    </div>`;
+            } else if (selected === 11) {
+                container.innerHTML = `
+                    <div class="row g-2">
+                        <div class="col-6">
+                            <label class="form-label small fw-semibold text-dark mb-1">รัศมีวงกลม (r)</label>
+                            <input type="number" id="m3_11_r" value="5" step="any" oninput="calcM3Result()" class="form-control bg-white">
+                        </div>
+                        <div class="col-6">
+                            <label class="form-label small fw-semibold text-dark mb-1">ระยะจุดภายนอกถึงศูนย์กลาง (d)</label>
+                            <input type="number" id="m3_11_d" value="13" step="any" oninput="calcM3Result()" class="form-control bg-white">
+                        </div>
+                    </div>`;
+            } else if (selected === 12) {
+                container.innerHTML = `
+                    <div>
+                        <label class="form-label small fw-semibold text-dark mb-1">มุมระหว่างเส้นสัมผัสกับคอร์ด หรือ มุมในส่วนโค้งตรงข้าม (°)</label>
+                        <input type="number" id="m3_12_val" value="58" step="any" oninput="calcM3Result()" class="form-control bg-white">
+                    </div>`;
+            }
+
+            calcM3Result();
+        }
+
+        function calcM3Result() {
+            const selected = parseInt(document.getElementById('m3CalcSelector').value, 10);
+            const resEl = document.getElementById('m3CalcResult');
+
+            if (selected === 1) {
+                const mode = document.getElementById('m3_1_mode').value;
+                const val = parseFloat(document.getElementById('m3_1_val').value);
+                if (isNaN(val) || val <= 0) { resEl.textContent = 'กรุณากรอกมุมที่มากกว่า 0 องศา'; return; }
+                if (mode === 'inscribed') {
+                    if (val >= 180) { resEl.textContent = 'มุมในส่วนโค้งต้องน้อยกว่า 180°'; return; }
+                    resEl.textContent = `มุมที่จุดศูนย์กลาง = ${(val * 2).toFixed(2)} องศา`;
+                } else {
+                    if (val >= 360) { resEl.textContent = 'มุมที่จุดศูนย์กลางต้องน้อยกว่า 360°'; return; }
+                    resEl.textContent = `มุมในส่วนโค้งเดียวกัน = ${(val / 2).toFixed(2)} องศา`;
+                }
+            } else if (selected === 2) {
+                const val = parseFloat(document.getElementById('m3_2_val').value);
+                if (isNaN(val) || val <= 0 || val >= 180) { resEl.textContent = 'กรุณากรอกมุมระหว่าง 0° ถึง 180°'; return; }
+                resEl.textContent = `มุมอื่น ๆ ที่รองรับด้วยส่วนโค้งเดียวกัน = ${val.toFixed(2)} องศา ทุกมุม`;
+            } else if (selected === 3) {
+                const val = parseFloat(document.getElementById('m3_3_val').value);
+                if (isNaN(val) || val <= 0 || val >= 90) { resEl.textContent = 'มุมแหลมต้องอยู่ระหว่าง 0° ถึง 90°'; return; }
+                resEl.textContent = `มุมในครึ่งวงกลม = 90.00° และมุมแหลมที่เหลือ = ${(90 - val).toFixed(2)}°`;
+            } else if (selected === 4) {
+                const val = parseFloat(document.getElementById('m3_4_val').value);
+                if (isNaN(val) || val <= 0 || val >= 180) { resEl.textContent = 'มุมภายในต้องอยู่ระหว่าง 0° ถึง 180°'; return; }
+                resEl.textContent = `มุมตรงข้ามของรูปสี่เหลี่ยมแนบใน = ${(180 - val).toFixed(2)} องศา`;
+            } else if (selected === 5) {
+                const val = parseFloat(document.getElementById('m3_5_val').value);
+                if (isNaN(val) || val <= 0 || val >= 180) { resEl.textContent = 'ขนาดมุมต้องอยู่ระหว่าง 0° ถึง 180°'; return; }
+                resEl.textContent = `มุมภายนอก = มุมตรงข้ามภายใน = ${val.toFixed(2)} องศา (และมุมประชิด = ${(180 - val).toFixed(2)}°)`;
+            } else if (selected === 6) {
+                const mode = document.getElementById('m3_6_mode').value;
+                const r = parseFloat(document.getElementById('m3_6_r').value);
+                const val2 = parseFloat(document.getElementById('m3_6_val2').value);
+                document.getElementById('m3_6_secondLabel').textContent = mode === 'chord' ? 'ระยะห่างถึงคอร์ด (a)' : 'ความยาวคอร์ดทั้งหมด (c)';
+
+                if (isNaN(r) || r <= 0 || isNaN(val2) || val2 <= 0) { resEl.textContent = 'กรุณากรอกค่าที่มากกว่า 0'; return; }
+                if (mode === 'chord') {
+                    if (val2 >= r) { resEl.textContent = 'ระยะห่างถึงคอร์ดต้องน้อยกว่ารัศมี (a < r)'; return; }
+                    const halfC = Math.sqrt(r * r - val2 * val2);
+                    resEl.textContent = `ความยาวคอร์ดทั้งหมด (c) = ${(halfC * 2).toFixed(2)} หน่วย (ครึ่งคอร์ด = ${halfC.toFixed(2)})`;
+                } else {
+                    const halfC = val2 / 2;
+                    if (halfC >= r) { resEl.textContent = 'ความยาวคอร์ดต้องน้อยกว่า 2r'; return; }
+                    const a = Math.sqrt(r * r - halfC * halfC);
+                    resEl.textContent = `ระยะห่างจากจุดศูนย์กลางถึงคอร์ด (a) = ${a.toFixed(2)} หน่วย`;
+                }
+            } else if (selected === 7) {
+                const c = parseFloat(document.getElementById('m3_7_c').value);
+                const ang = parseFloat(document.getElementById('m3_7_ang').value);
+                if (isNaN(c) || c <= 0 || isNaN(ang) || ang <= 0 || ang >= 90) { resEl.textContent = 'กรุณากรอกความยาวคอร์ด > 0 และมุมแหลม 0°–90°'; return; }
+                resEl.textContent = `มุมที่ตั้งฉากกับคอร์ด = 90.00°, แบ่งครึ่งคอร์ดข้างละ ${(c / 2).toFixed(2)} หน่วย, มุมที่เหลือ = ${(90 - ang).toFixed(2)}°`;
+            } else if (selected === 8) {
+                const c1 = parseFloat(document.getElementById('m3_8_c1').value);
+                const d1 = parseFloat(document.getElementById('m3_8_d1').value);
+                if (isNaN(c1) || c1 <= 0 || isNaN(d1) || d1 <= 0) { resEl.textContent = 'กรุณากรอกความยาวและระยะห่างที่มากกว่า 0'; return; }
+                resEl.textContent = `คอร์ดที่ยาวเท่ากัน (${c1.toFixed(2)} หน่วย) จะอยู่ห่างจากจุดศูนย์กลางเท่ากันคือ ${d1.toFixed(2)} หน่วย`;
+            } else if (selected === 9) {
+                const ang = parseFloat(document.getElementById('m3_9_ang').value);
+                if (isNaN(ang) || ang <= 0 || ang >= 90) { resEl.textContent = 'กรุณากรอกมุมแหลมระหว่าง 0° ถึง 90°'; return; }
+                resEl.textContent = `มุมที่จุดสัมผัส = 90.00° และมุมแหลมที่จุดภายนอก = ${(90 - ang).toFixed(2)}°`;
+            } else if (selected === 10) {
+                const len = parseFloat(document.getElementById('m3_10_len').value);
+                if (isNaN(len) || len <= 0) { resEl.textContent = 'กรุณากรอกความยาวเส้นสัมผัสมากกว่า 0'; return; }
+                resEl.textContent = `ส่วนของเส้นสัมผัสอีกเส้นหนึ่งจากจุดภายนอกเดียวกันยาวเท่ากับ ${len.toFixed(2)} หน่วย`;
+            } else if (selected === 11) {
+                const r = parseFloat(document.getElementById('m3_11_r').value);
+                const d = parseFloat(document.getElementById('m3_11_d').value);
+                if (isNaN(r) || r <= 0 || isNaN(d) || d <= 0) { resEl.textContent = 'กรุณากรอกค่าที่มากกว่า 0'; return; }
+                if (d <= r) { resEl.textContent = 'ระยะห่าง (d) ต้องมากกว่ารัศมี (r)'; return; }
+                const t = Math.sqrt(d * d - r * r);
+                resEl.textContent = `ความยาวเส้นสัมผัสวงกลม (t) = ${t.toFixed(2)} หน่วย`;
+            } else if (selected === 12) {
+                const val = parseFloat(document.getElementById('m3_12_val').value);
+                if (isNaN(val) || val <= 0 || val >= 180) { resEl.textContent = 'กรุณากรอกมุมระหว่าง 0° ถึง 180°'; return; }
+                resEl.textContent = `มุมในส่วนโค้งที่อยู่ตรงข้ามกับคอร์ด (และมุมระหว่างเส้นสัมผัสกับคอร์ด) = ${val.toFixed(2)} องศา`;
+            }
+        }
+
+        // ==========================================
+        // 8. เริ่มต้นการทำงานเมื่อโหลดหน้าเว็บเสร็จสมบูรณ์
+        // ==========================================
+        window.onload = function () {
+            // ล้างสถานะป๊อปอัปที่อาจค้างอยู่จากไฟล์ที่บันทึกไว้ก่อนหน้า
+            forceCloseModalElement('deployGuideModal');
+            forceCloseModalElement('piWelcomeModal');
+            cleanupModalBackdrops();
+
+            if (typeof bootstrap !== 'undefined') {
+                const deployEl = document.getElementById('deployGuideModal');
+                if (deployEl) deployModalInstance = new bootstrap.Modal(deployEl);
+
+                const modalEl = document.getElementById('piWelcomeModal');
+                if (modalEl) {
+                    piModalInstance = new bootstrap.Modal(modalEl);
+                    piModalInstance.show();
+                }
+            }
+            updateBasicCalc();
+            renderReverseInputs();
+            renderTheoremsGrid(m3TheoremsData);
+            renderM3Calculator();
+            updateGeometryCalc();
+        };
+
+        window.addEventListener('resize', () => {
+            if (!document.getElementById('panel-geometry').classList.contains('d-none')) {
+                updateGeometryCalc();
+            }
+        });
+    </script>
+
+</body></html>
